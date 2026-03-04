@@ -1,0 +1,1100 @@
+POSICION,CATEGORIA,ATRIBUTO
+PORTERO,PORTERO (DEFENSA),Tarea: Defensa
+PORTERO,PORTERO (DEFENSA),Mentalidad: Defensiva
+PORTERO,PORTERO (DEFENSA),Entradas: Elegible (Entrar mas duro / Suavizar entradas)
+PORTERO,PORTERO (DEFENSA),Pases directos: Mas cortos / Estandar / Mas directos
+PORTERO,PORTERO (DEFENSA),Riesgos en los pases: Elegible (Tomar mas / menos riesgos)
+PORTERO,PORTERO (DEFENSA),Regate: Bloqueado (Rojo)
+PORTERO,PORTERO CIERRE (DEFENSA),Mentalidad: Defensiva
+PORTERO,PORTERO CIERRE (DEFENSA),Entradas: Elegible (Mas duras / Suavizar entradas)
+PORTERO,PORTERO CIERRE (DEFENSA),Pases: Mas cortos / Estandar / Mas directos
+PORTERO,PORTERO CIERRE (DEFENSA),Riesgos en los pases: Elegible (Tomar mas o menos riesgos)
+PORTERO,PORTERO CIERRE (DEFENSA),Regate: Bloqueado (Rojo)
+PORTERO,PORTERO CIERRE (APOYO),Mentalidad: Equilibrada
+PORTERO,PORTERO CIERRE (APOYO),Entradas: Elegible (Mas duras / Suavizar entradas)
+PORTERO,PORTERO CIERRE (APOYO),Pases: Mas cortos / Estandar / Mas directos
+PORTERO,PORTERO CIERRE (APOYO),Riesgos en los pases: Tomar mas riesgos (Verde) / Tomar menos riesgos (Rojo)
+PORTERO,PORTERO CIERRE (APOYO),Regate: Bloqueado (Rojo)
+PORTERO,PORTERO CIERRE (ATAQUE),Mentalidad: Ofensiva
+PORTERO,PORTERO CIERRE (ATAQUE),Entradas: Elegible (Mas duras / Suavizar entradas)
+PORTERO,PORTERO CIERRE (ATAQUE),Pases: Mas cortos / Estandar / Mas directos
+PORTERO,PORTERO CIERRE (ATAQUE),Riesgos en los pases: Tomar mas riesgos (Verde) / Tomar menos riesgos (Rojo)
+PORTERO,PORTERO CIERRE (ATAQUE),Regate: Regatear mas (Verde) / Regatear menos (Rojo)
+DEFENSA CENTRAL,DEFENSA CENTRAL (DEFENSA),Mentalidad: Defensiva
+DEFENSA CENTRAL,DEFENSA CENTRAL (DEFENSA),Activar presion: Elegir una (Menos insistente / Equilibrado / Mas insistente)
+DEFENSA CENTRAL,DEFENSA CENTRAL (DEFENSA),Marcaje (Mas Ferreos): Elegible
+DEFENSA CENTRAL,DEFENSA CENTRAL (DEFENSA),Entradas (Duro / Suave): Elegible
+DEFENSA CENTRAL,DEFENSA CENTRAL (DEFENSA),Mantener posicion: Fijo (Verde)
+DEFENSA CENTRAL,DEFENSA CENTRAL (DEFENSA),Abrirse a banda: Elegible
+DEFENSA CENTRAL,DEFENSA CENTRAL (DEFENSA),Regatear mas: Bloqueado (Rojo)
+DEFENSA CENTRAL,DEFENSA CENTRAL (DEFENSA),Regatear menos: Fijo (Verde)
+DEFENSA CENTRAL,DEFENSA CENTRAL (DEFENSA),Disparar mas: Bloqueado (Rojo)
+DEFENSA CENTRAL,DEFENSA CENTRAL (DEFENSA),Disparar menos: Fijo (Verde)
+DEFENSA CENTRAL,DEFENSA CENTRAL (DEFENSA),Riesgo (Tomar mas/menos riesgos): Elegible
+DEFENSA CENTRAL,DEFENSA CENTRAL (DEFENSA),Pases Directos: Elegir una (Mas cortos / Estandar / Mas directos)
+DEFENSA CENTRAL,DEFENSA CENTRAL (TAPON),Mentalidad: Cauta
+DEFENSA CENTRAL,DEFENSA CENTRAL (TAPON),Activar presion: Elegir una (Menos insistente / Equilibrado / Mas insistente)
+DEFENSA CENTRAL,DEFENSA CENTRAL (TAPON),Marcaje (Mas Ferreos): Elegible
+DEFENSA CENTRAL,DEFENSA CENTRAL (TAPON),Entradas (Duro / Suave): Elegible
+DEFENSA CENTRAL,DEFENSA CENTRAL (TAPON),Mantener posicion: Elegible
+DEFENSA CENTRAL,DEFENSA CENTRAL (TAPON),Abrirse a banda: Elegible
+DEFENSA CENTRAL,DEFENSA CENTRAL (TAPON),Regatear mas: Bloqueado (Rojo)
+DEFENSA CENTRAL,DEFENSA CENTRAL (TAPON),Regatear menos: Fijo (Verde)
+DEFENSA CENTRAL,DEFENSA CENTRAL (TAPON),Disparar mas: Bloqueado (Rojo)
+DEFENSA CENTRAL,DEFENSA CENTRAL (TAPON),Disparar menos: Fijo (Verde)
+DEFENSA CENTRAL,DEFENSA CENTRAL (TAPON),Riesgo (Tomar mas/menos riesgos): Elegible
+DEFENSA CENTRAL,DEFENSA CENTRAL (TAPON),Pases Directos: Elegir una (Mas cortos / Estandar / Mas directos)
+DEFENSA CENTRAL,DEFENSA CENTRAL (CUBRIR),Mentalidad: Defensiva
+DEFENSA CENTRAL,DEFENSA CENTRAL (CUBRIR),Activar presion: Elegir una (Menos insistente / Equilibrado / Mas insistente)
+DEFENSA CENTRAL,DEFENSA CENTRAL (CUBRIR),Marcaje (Mas Ferreos): Elegible
+DEFENSA CENTRAL,DEFENSA CENTRAL (CUBRIR),Entradas (Duro / Suave): Elegible
+DEFENSA CENTRAL,DEFENSA CENTRAL (CUBRIR),Mantener posicion: Elegible
+DEFENSA CENTRAL,DEFENSA CENTRAL (CUBRIR),Abrirse a banda: Elegible
+DEFENSA CENTRAL,DEFENSA CENTRAL (CUBRIR),Regatear mas: Bloqueado (Rojo)
+DEFENSA CENTRAL,DEFENSA CENTRAL (CUBRIR),Regatear menos: Fijo (Verde)
+DEFENSA CENTRAL,DEFENSA CENTRAL (CUBRIR),Disparar mas: Bloqueado (Rojo)
+DEFENSA CENTRAL,DEFENSA CENTRAL (CUBRIR),Disparar menos: Fijo (Verde)
+DEFENSA CENTRAL,DEFENSA CENTRAL (CUBRIR),Riesgo (Tomar mas/menos riesgos): Elegible
+DEFENSA CENTRAL,DEFENSA CENTRAL (CUBRIR),Pases Directos: Elegir una (Mas cortos / Estandar / Mas directos)
+DEFENSA CENTRAL,LIBERO (DEFENSA),Mentalidad: Defensiva
+DEFENSA CENTRAL,LIBERO (DEFENSA),Activar presion: Elegir una (Menos insistente / Equilibrado / Mas insistente)
+DEFENSA CENTRAL,LIBERO (DEFENSA),Marcaje (Mas Ferreos): Elegible
+DEFENSA CENTRAL,LIBERO (DEFENSA),Entradas (Duro / Suave): Elegible
+DEFENSA CENTRAL,LIBERO (DEFENSA),Mantener posicion: Fijo (Verde)
+DEFENSA CENTRAL,LIBERO (DEFENSA),Abrirse a banda: Elegible
+DEFENSA CENTRAL,LIBERO (DEFENSA),Regate (Mas / Menos): Elegible
+DEFENSA CENTRAL,LIBERO (DEFENSA),Disparos (Mas / Menos): Elegible
+DEFENSA CENTRAL,LIBERO (DEFENSA),Riesgo (Mas / Menos riesgos): Elegible
+DEFENSA CENTRAL,LIBERO (DEFENSA),Pases Directos: Elegir una (Mas cortos / Estandar / Mas directos)
+DEFENSA CENTRAL,LIBERO (APOYO),Mentalidad: Equilibrada
+DEFENSA CENTRAL,LIBERO (APOYO),Activar presion: Elegir una (Menos insistente / Equilibrado / Mas insistente)
+DEFENSA CENTRAL,LIBERO (APOYO),Marcaje (Mas Ferreos): Elegible
+DEFENSA CENTRAL,LIBERO (APOYO),Entradas (Duro / Suave): Elegible
+DEFENSA CENTRAL,LIBERO (APOYO),Mantener posicion: Elegible
+DEFENSA CENTRAL,LIBERO (APOYO),Abrirse a banda: Elegible
+DEFENSA CENTRAL,LIBERO (APOYO),Regate (Mas / Menos): Elegible
+DEFENSA CENTRAL,LIBERO (APOYO),Disparos (Mas / Menos): Elegible
+DEFENSA CENTRAL,LIBERO (APOYO),Riesgo (Mas / Menos riesgos): Elegible
+DEFENSA CENTRAL,LIBERO (APOYO),Pases Directos: Elegir una (Mas cortos / Estandar / Mas directos)
+DEFENSA CENTRAL,DEFENSA CON TOQUE (DEFENSA),Mentalidad: Defensiva
+DEFENSA CENTRAL,DEFENSA CON TOQUE (DEFENSA),Activar presion: Elegir una (Menos insistente / Equilibrada / Mas insistente)
+DEFENSA CENTRAL,DEFENSA CON TOQUE (DEFENSA),Marcajes (Mas Ferreos): Elegible
+DEFENSA CENTRAL,DEFENSA CON TOQUE (DEFENSA),Entradas (Duro / Suave): Elegible
+DEFENSA CENTRAL,DEFENSA CON TOQUE (DEFENSA),Mantener posicion: Fijo (Verde)
+DEFENSA CENTRAL,DEFENSA CON TOQUE (DEFENSA),Abrirse a banda: Elegible
+DEFENSA CENTRAL,DEFENSA CON TOQUE (DEFENSA),Regate (Mas / Menos): Elegible
+DEFENSA CENTRAL,DEFENSA CON TOQUE (DEFENSA),Disparos (Mas / Menos): Elegible
+DEFENSA CENTRAL,DEFENSA CON TOQUE (DEFENSA),Tomar mas riesgos: Fijo (Verde)
+DEFENSA CENTRAL,DEFENSA CON TOQUE (DEFENSA),Tomar menos riesgos: Bloqueado (Rojo)
+DEFENSA CENTRAL,DEFENSA CON TOQUE (DEFENSA),Pases Directos: Elegir una (Mas cortos / Estandar)
+DEFENSA CENTRAL,DEFENSA CON TOQUE (TAPON),Mentalidad: Cauta
+DEFENSA CENTRAL,DEFENSA CON TOQUE (TAPON),Activar presion: Elegir una (Menos insistente / Equilibrada / Mas insistente)
+DEFENSA CENTRAL,DEFENSA CON TOQUE (TAPON),Marcajes (Mas Ferreos): Elegible
+DEFENSA CENTRAL,DEFENSA CON TOQUE (TAPON),Entradas (Duro / Suave): Elegible
+DEFENSA CENTRAL,DEFENSA CON TOQUE (TAPON),Mantener posicion: Elegible
+DEFENSA CENTRAL,DEFENSA CON TOQUE (TAPON),Abrirse a banda: Elegible
+DEFENSA CENTRAL,DEFENSA CON TOQUE (TAPON),Regate (Mas / Menos): Elegible
+DEFENSA CENTRAL,DEFENSA CON TOQUE (TAPON),Disparos (Mas / Menos): Elegible
+DEFENSA CENTRAL,DEFENSA CON TOQUE (TAPON),Tomar mas riesgos: Fijo (Verde)
+DEFENSA CENTRAL,DEFENSA CON TOQUE (TAPON),Tomar menos riesgos: Bloqueado (Rojo)
+DEFENSA CENTRAL,DEFENSA CON TOQUE (TAPON),Pases Directos: Elegir una (Mas cortos / Estandar)
+DEFENSA CENTRAL,DEFENSA CON TOQUE (CUBRIR),Mentalidad: Defensiva
+DEFENSA CENTRAL,DEFENSA CON TOQUE (CUBRIR),Activar presion: Elegir una (Menos insistente / Equilibrada / Mas insistente)
+DEFENSA CENTRAL,DEFENSA CON TOQUE (CUBRIR),Marcajes (Mas Ferreos): Elegible
+DEFENSA CENTRAL,DEFENSA CON TOQUE (CUBRIR),Entradas (Duro / Suave): Elegible
+DEFENSA CENTRAL,DEFENSA CON TOQUE (CUBRIR),Mantener posicion: Elegible
+DEFENSA CENTRAL,DEFENSA CON TOQUE (CUBRIR),Abrirse a banda: Elegible
+DEFENSA CENTRAL,DEFENSA CON TOQUE (CUBRIR),Regate (Mas / Menos): Elegible
+DEFENSA CENTRAL,DEFENSA CON TOQUE (CUBRIR),Disparos (Mas / Menos): Elegible
+DEFENSA CENTRAL,DEFENSA CON TOQUE (CUBRIR),Tomar mas riesgos: Fijo (Verde)
+DEFENSA CENTRAL,DEFENSA CON TOQUE (CUBRIR),Tomar menos riesgos: Bloqueado (Rojo)
+DEFENSA CENTRAL,DEFENSA CON TOQUE (CUBRIR),Pases Directos: Elegir una (Mas cortos / Estandar)
+DEFENSA CENTRAL,CENTRAL PRACTICO (DEFENSA),Mentalidad: Defensiva
+DEFENSA CENTRAL,CENTRAL PRACTICO (DEFENSA),Libertad de movimientos (Mantener posicion): No elegible (Verde)
+DEFENSA CENTRAL,CENTRAL PRACTICO (DEFENSA),Posicionamiento con balon (Abrirse a banda): Elegible
+DEFENSA CENTRAL,CENTRAL PRACTICO (DEFENSA),Activar presion: Elegir una (Menos Insist. / Equilibrado / Mas insist.)
+DEFENSA CENTRAL,CENTRAL PRACTICO (DEFENSA),Marcajes: Marcajes mas ferreos (Elegible)
+DEFENSA CENTRAL,CENTRAL PRACTICO (DEFENSA),Entradas: Entrar mas duro (Elegible) / Suavizar entradas (Rojo)
+DEFENSA CENTRAL,CENTRAL PRACTICO (DEFENSA),Marcar jugador especifico: Elegible
+DEFENSA CENTRAL,CENTRAL PRACTICO (DEFENSA),Marcar posicion especifica: Elegible
+DEFENSA CENTRAL,CENTRAL PRACTICO (DEFENSA),Regate: Regatear mas (Rojo) / Regatear menos (Verde)
+DEFENSA CENTRAL,CENTRAL PRACTICO (DEFENSA),Disparos: Disparar mas (Rojo) / Disparar menos (Verde)
+DEFENSA CENTRAL,CENTRAL PRACTICO (DEFENSA),Riesgo en los pases: Tomar mas riesgos (Rojo) / Tomar menos riesgos (Verde)
+DEFENSA CENTRAL,CENTRAL PRACTICO (DEFENSA),Pases directos: Pases mas directos
+DEFENSA CENTRAL,CENTRAL PRACTICO (TAPON),Mentalidad: Cauta
+DEFENSA CENTRAL,CENTRAL PRACTICO (TAPON),Libertad de movimientos (Mantener posicion): No elegible (Verde)
+DEFENSA CENTRAL,CENTRAL PRACTICO (TAPON),Posicionamiento con balon (Abrirse a banda): Elegible
+DEFENSA CENTRAL,CENTRAL PRACTICO (TAPON),Activar presion: Elegir una (Menos Insist. / Equilibrado / Mas insist.)
+DEFENSA CENTRAL,CENTRAL PRACTICO (TAPON),Marcajes: Marcajes mas ferreos (Elegible)
+DEFENSA CENTRAL,CENTRAL PRACTICO (TAPON),Entradas: Entrar mas duro (Elegible) / Suavizar entradas (Rojo)
+DEFENSA CENTRAL,CENTRAL PRACTICO (TAPON),Marcar jugador especifico: Elegible
+DEFENSA CENTRAL,CENTRAL PRACTICO (TAPON),Marcar posicion especifica: Elegible
+DEFENSA CENTRAL,CENTRAL PRACTICO (TAPON),Regate: Regatear mas (Rojo) / Regatear menos (Verde)
+DEFENSA CENTRAL,CENTRAL PRACTICO (TAPON),Disparos: Disparar mas (Rojo) / Disparar menos (Verde)
+DEFENSA CENTRAL,CENTRAL PRACTICO (TAPON),Riesgo en los pases: Tomar mas riesgos (Rojo) / Tomar menos riesgos (Verde)
+DEFENSA CENTRAL,CENTRAL PRACTICO (TAPON),Pases directos: Pases mas directos
+DEFENSA CENTRAL,CENTRAL PRACTICO (CUBRIR),Mentalidad: Defensiva
+DEFENSA CENTRAL,CENTRAL PRACTICO (CUBRIR),Libertad de movimientos (Mantener posicion): Elegible
+DEFENSA CENTRAL,CENTRAL PRACTICO (CUBRIR),Posicionamiento con balon (Abrirse a banda): Elegible
+DEFENSA CENTRAL,CENTRAL PRACTICO (CUBRIR),Activar presion: Elegir una (Menos Insist. / Equilibrado / Mas insist.)
+DEFENSA CENTRAL,CENTRAL PRACTICO (CUBRIR),Marcajes: Marcajes mas ferreos (Elegible)
+DEFENSA CENTRAL,CENTRAL PRACTICO (CUBRIR),Entradas: Entrar mas duro (Elegible) / Suavizar entradas (Rojo)
+DEFENSA CENTRAL,CENTRAL PRACTICO (CUBRIR),Marcar jugador especifico: Elegible
+DEFENSA CENTRAL,CENTRAL PRACTICO (CUBRIR),Marcar posicion especifica: Elegible
+DEFENSA CENTRAL,CENTRAL PRACTICO (CUBRIR),Regate: Regatear mas (Rojo) / Regatear menos (Verde)
+DEFENSA CENTRAL,CENTRAL PRACTICO (CUBRIR),Disparos: Disparar mas (Rojo) / Disparar menos (Verde)
+DEFENSA CENTRAL,CENTRAL PRACTICO (CUBRIR),Riesgo en los pases: Tomar mas riesgos (Rojo) / Tomar menos riesgos (Verde)
+DEFENSA CENTRAL,CENTRAL PRACTICO (CUBRIR),Pases directos: Pases mas directos
+LATERAL,LATERAL (DEFENSA),Mentalidad: Defensiva
+LATERAL,LATERAL (DEFENSA),Activar presion: Elegir una (Menos insistente / Equilibrado / Mas insistente)
+LATERAL,LATERAL (DEFENSA),Marcajes: Marcajes mas ferreos (Elegible)
+LATERAL,LATERAL (DEFENSA),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+LATERAL,LATERAL (DEFENSA),Marcar jug. / posic.: Elegible
+LATERAL,LATERAL (DEFENSA),Subir mas: Rojo
+LATERAL,LATERAL (DEFENSA),Amplitud: Situarse mas cerrado / Abrirse a banda (Elegibles)
+LATERAL,LATERAL (DEFENSA),Libertad Mov. (Mantener posicion): Fijo Verde
+LATERAL,LATERAL (DEFENSA),Movimiento: Recortar hacia dentro / Abrirse con el balon (Elegibles)
+LATERAL,LATERAL (DEFENSA),Pases directos: Mas cortos / Estandar / Mas directos (Sujeto a Regla B)
+LATERAL,LATERAL (DEFENSA),Centrar desde: Centrar desde atras (Verde) / Desde la cal (Rojo)
+LATERAL,LATERAL (DEFENSA),Frecuencia centros: Centrar mas o menos a menudo (Elegible)
+LATERAL,LATERAL (DEFENSA),Regate: Regatear mas (Rojo) / Regatear menos (Elegible)
+LATERAL,LATERAL (DEFENSA),Disparos: Disparar mas / menos a menudo (Elegible)
+LATERAL,LATERAL (DEFENSA),Riesgo en los pases: Tomar mas riesgos (Rojo) / Tomar menos riesgos (Verde)
+LATERAL,LATERAL (DEFENSA),Centrar hacia: Elegir entre 2º palo / Centro / 1er palo / Delantero obj.
+LATERAL,LATERAL (APOYO),Mentalidad: Equilibrada
+LATERAL,LATERAL (APOYO),Activar presion: Elegir una (Menos insistente / Equilibrado / Mas insistente)
+LATERAL,LATERAL (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+LATERAL,LATERAL (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+LATERAL,LATERAL (APOYO),Marcar jug. / posic.: Elegible
+LATERAL,LATERAL (APOYO),Subir mas: Elegible
+LATERAL,LATERAL (APOYO),Amplitud: Situarse mas cerrado / Abrirse a banda (Elegibles)
+LATERAL,LATERAL (APOYO),Libertad Mov. (Mantener posicion): Elegible
+LATERAL,LATERAL (APOYO),Movimiento: Recortar hacia dentro / Abrirse con el balon (Elegibles)
+LATERAL,LATERAL (APOYO),Pases directos: Mas cortos / Estandar / Mas directos (Sujeto a Regla B)
+LATERAL,LATERAL (APOYO),Centrar desde: Centrar desde atras o desde la cal (Elegible)
+LATERAL,LATERAL (APOYO),Frecuencia centros: Centrar mas o menos a menudo (Elegible)
+LATERAL,LATERAL (APOYO),Regate: Regatear mas o menos (Elegible)
+LATERAL,LATERAL (APOYO),Disparos: Disparar mas / menos a menudo (Elegible)
+LATERAL,LATERAL (APOYO),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+LATERAL,LATERAL (APOYO),Centrar hacia: Elegir entre 2º palo / Centro / 1er palo / Delantero obj.
+LATERAL,LATERAL (ATAQUE),Mentalidad: Positiva
+LATERAL,LATERAL (ATAQUE),Activar presion: Elegir una (Menos insistente / Equilibrado / Mas insistente)
+LATERAL,LATERAL (ATAQUE),Marcajes: Marcajes mas ferreos (Elegible)
+LATERAL,LATERAL (ATAQUE),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+LATERAL,LATERAL (ATAQUE),Marcar jug. / posic.: Elegible
+LATERAL,LATERAL (ATAQUE),Subir mas: Verde
+LATERAL,LATERAL (ATAQUE),Amplitud: Situarse mas cerrado / Abrirse a banda (Elegibles)
+LATERAL,LATERAL (ATAQUE),Libertad Mov. (Mantener posicion): Fijo Rojo
+LATERAL,LATERAL (ATAQUE),Movimiento: Recortar hacia dentro / Abrirse con el balon (Elegibles)
+LATERAL,LATERAL (ATAQUE),Pases directos: Mas cortos / Estandar / Mas directos (Sujeto a Regla B)
+LATERAL,LATERAL (ATAQUE),Centrar desde: Centrar desde la cal (Elegible) / Desde atras (Rojo)
+LATERAL,LATERAL (ATAQUE),Frecuencia centros: Centrar mas a menudo (Fijo Verde) / Menos a menudo (Rojo)
+LATERAL,LATERAL (ATAQUE),Regate: Regatear mas o menos (Elegible)
+LATERAL,LATERAL (ATAQUE),Disparos: Disparar mas / menos a menudo (Elegible)
+LATERAL,LATERAL (ATAQUE),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+LATERAL,LATERAL (ATAQUE),Centrar hacia: Elegir entre 2º palo / Centro / 1er palo / Delantero obj.
+LATERAL,LATERAL (AUTOMATICO),Mentalidad: Segun Mentalidad del Equipo
+LATERAL,LATERAL (AUTOMATICO),Activar presion: Elegir una (Menos insistente / Equilibrado / Mas insistente)
+LATERAL,LATERAL (AUTOMATICO),Marcajes: Marcajes mas ferreos (Elegible)
+LATERAL,LATERAL (AUTOMATICO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+LATERAL,LATERAL (AUTOMATICO),Marcar jug. / posic.: Elegible
+LATERAL,LATERAL (AUTOMATICO),Subir mas: Elegible
+LATERAL,LATERAL (AUTOMATICO),Amplitud: Situarse mas cerrado / Abrirse a banda (Elegibles)
+LATERAL,LATERAL (AUTOMATICO),Libertad Mov. (Mantener posicion): Elegible
+LATERAL,LATERAL (AUTOMATICO),Movimiento: Recortar hacia dentro / Abrirse con el balon (Elegibles)
+LATERAL,LATERAL (AUTOMATICO),Pases directos: Mas cortos / Estandar / Mas directos (Sujeto a Regla B)
+LATERAL,LATERAL (AUTOMATICO),Centrar desde: Centrar desde atras o desde la cal (Elegible)
+LATERAL,LATERAL (AUTOMATICO),Frecuencia centros: Centrar mas o menos a menudo (Elegible)
+LATERAL,LATERAL (AUTOMATICO),Regate: Regatear mas o menos (Elegible)
+LATERAL,LATERAL (AUTOMATICO),Disparos: Disparar mas / menos a menudo (Elegible)
+LATERAL,LATERAL (AUTOMATICO),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+LATERAL,LATERAL (AUTOMATICO),Centrar hacia: Elegir entre 2º palo / Centro / 1er palo / Delantero obj.
+LATERAL,CARRILERO (DEFENSA),Mentalidad: Defensiva
+LATERAL,CARRILERO (DEFENSA),Activar presion: Elegir una (Menos insistente / Equilibrado / Mas insistente)
+LATERAL,CARRILERO (DEFENSA),Marcajes: Marcajes mas ferreos (Elegible)
+LATERAL,CARRILERO (DEFENSA),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+LATERAL,CARRILERO (DEFENSA),Marcar jugador / posicion.: Elegible
+LATERAL,CARRILERO (DEFENSA),Subir mas: Rojo
+LATERAL,CARRILERO (DEFENSA),Amplitud: Situarse mas cerrado / Abrirse a banda (Elegibles)
+LATERAL,CARRILERO (DEFENSA),Libertad de movimientos (Mantener posicion): Fijo Verde
+LATERAL,CARRILERO (DEFENSA),Movimiento: Recortar hacia dentro / Abrirse con el balon (Elegibles)
+LATERAL,CARRILERO (DEFENSA),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos) (Sujeto a Regla B)
+LATERAL,CARRILERO (DEFENSA),Centrar desde: Centrar desde atras (Verde) / Desde la cal (Rojo)
+LATERAL,CARRILERO (DEFENSA),Frecuencia centros: Centrar mas o menos a menudo (Elegible)
+LATERAL,CARRILERO (DEFENSA),Regate: Regatear mas (Rojo) / Regatear menos (Elegible)
+LATERAL,CARRILERO (DEFENSA),Disparos: Disparar mas / menos a menudo (Elegible)
+LATERAL,CARRILERO (DEFENSA),Riesgo en los pases: Tomar mas riesgos (Rojo) / Tomar menos riesgos (Verde)
+LATERAL,CARRILERO (DEFENSA),Centrar hacia: Elegir entre 2º palo / Centro / 1er palo / Delantero obj.
+LATERAL,CARRILERO (APOYO),Mentalidad: Equilibrada
+LATERAL,CARRILERO (APOYO),Activar presion: Elegir una (Menos insistente / Equilibrado / Mas insistente)
+LATERAL,CARRILERO (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+LATERAL,CARRILERO (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+LATERAL,CARRILERO (APOYO),Marcar jugador / posicion.: Elegible
+LATERAL,CARRILERO (APOYO),Subir mas: Verde
+LATERAL,CARRILERO (APOYO),Amplitud: Situarse mas cerrado / Abrirse a banda (Elegibles)
+LATERAL,CARRILERO (APOYO),Libertad de movimientos (Mantener posicion): Fijo Rojo
+LATERAL,CARRILERO (APOYO),Movimiento: Recortar hacia dentro / Abrirse con el balon (Elegibles)
+LATERAL,CARRILERO (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos) (Sujeto a Regla B)
+LATERAL,CARRILERO (APOYO),Centrar desde: Elegible (Atras / La cal)
+LATERAL,CARRILERO (APOYO),Frecuencia centros: Centrar mas o menos a menudo (Elegible)
+LATERAL,CARRILERO (APOYO),Regate: Regatear mas o menos (Elegible)
+LATERAL,CARRILERO (APOYO),Disparos: Disparar mas / menos a menudo (Elegible)
+LATERAL,CARRILERO (APOYO),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+LATERAL,CARRILERO (APOYO),Centrar hacia: Elegir entre 2º palo / Centro / 1er palo / Delantero obj.
+LATERAL,CARRILERO (ATAQUE),Mentalidad: Positiva
+LATERAL,CARRILERO (ATAQUE),Activar presion: Elegir una (Menos insistente / Equilibrado / Mas insistente)
+LATERAL,CARRILERO (ATAQUE),Marcajes: Marcajes mas ferreos (Elegible)
+LATERAL,CARRILERO (ATAQUE),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+LATERAL,CARRILERO (ATAQUE),Marcar jugador / posicion.: Elegible
+LATERAL,CARRILERO (ATAQUE),Subir mas: Verde
+LATERAL,CARRILERO (ATAQUE),Amplitud: Situarse mas cerrado / Abrirse a banda (Elegibles)
+LATERAL,CARRILERO (ATAQUE),Libertad de movimientos (Mantener posicion): Fijo Rojo
+LATERAL,CARRILERO (ATAQUE),Movimiento: Recortar hacia dentro / Abrirse con el balon (Elegibles)
+LATERAL,CARRILERO (ATAQUE),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos) (Sujeto a Regla B)
+LATERAL,CARRILERO (ATAQUE),Centrar desde: Centrar desde atras (Rojo) / Desde la cal (Verde)
+LATERAL,CARRILERO (ATAQUE),Frecuencia centros: Centrar mas o menos a menudo (Elegible)
+LATERAL,CARRILERO (ATAQUE),Regate: Regatear mas o menos (Elegible)
+LATERAL,CARRILERO (ATAQUE),Disparos: Disparar mas / menos a menudo (Elegible)
+LATERAL,CARRILERO (ATAQUE),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+LATERAL,CARRILERO (ATAQUE),Centrar hacia: Elegir entre 2º palo / Centro / 1er palo / Delantero obj.
+LATERAL,CARRILERO (AUTOMATICO),Mentalidad: Segun Mentalidad del Equipo
+LATERAL,CARRILERO (AUTOMATICO),Activar presion: Elegir una (Menos insistente / Equilibrado / Mas insistente)
+LATERAL,CARRILERO (AUTOMATICO),Marcajes: Marcajes mas ferreos (Elegible)
+LATERAL,CARRILERO (AUTOMATICO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+LATERAL,CARRILERO (AUTOMATICO),Marcar jugador / posicion.: Elegible
+LATERAL,CARRILERO (AUTOMATICO),Subir mas: Elegible
+LATERAL,CARRILERO (AUTOMATICO),Amplitud: Situarse mas cerrado / Abrirse a banda (Elegibles)
+LATERAL,CARRILERO (AUTOMATICO),Libertad de movimientos (Mantener posicion): Elegible
+LATERAL,CARRILERO (AUTOMATICO),Movimiento: Recortar hacia dentro / Abrirse con el balon (Elegibles)
+LATERAL,CARRILERO (AUTOMATICO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos) (Sujeto a Regla B)
+LATERAL,CARRILERO (AUTOMATICO),Centrar desde: Elegible (Atras / La cal)
+LATERAL,CARRILERO (AUTOMATICO),Frecuencia centros: Centrar mas o menos a menudo (Elegible)
+LATERAL,CARRILERO (AUTOMATICO),Regate: Regatear mas o menos (Elegible)
+LATERAL,CARRILERO (AUTOMATICO),Disparos: Disparar mas / menos a menudo (Elegible)
+LATERAL,CARRILERO (AUTOMATICO),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+LATERAL,CARRILERO (AUTOMATICO),Centrar hacia: Elegir entre 2º palo / Centro / 1er palo / Delantero obj.
+LATERAL,LATERAL PRACTICO (DEFENSA),Mentalidad: Defensiva
+LATERAL,LATERAL PRACTICO (DEFENSA),Activar presion: Elegir una (Menos insistente / Equilibrado / Mas insistente)
+LATERAL,LATERAL PRACTICO (DEFENSA),Marcajes: Marcajes mas ferreos (Elegible)
+LATERAL,LATERAL PRACTICO (DEFENSA),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+LATERAL,LATERAL PRACTICO (DEFENSA),Marcar jugador / posicion: Elegible
+LATERAL,LATERAL PRACTICO (DEFENSA),Subir mas: Rojo
+LATERAL,LATERAL PRACTICO (DEFENSA),Amplitud: Situarse mas cerrado / Abrirse a banda (Elegibles)
+LATERAL,LATERAL PRACTICO (DEFENSA),Libertad de movimientos: Mantener posicion (Fijo Verde)
+LATERAL,LATERAL PRACTICO (DEFENSA),Movimiento: Recortar hacia dentro / Abrirse con el balon (Elegibles)
+LATERAL,LATERAL PRACTICO (DEFENSA),Pases directos: Mas directos
+LATERAL,LATERAL PRACTICO (DEFENSA),Centrar desde: Centrar desde atras (Rojo) / Desde la cal (Rojo)
+LATERAL,LATERAL PRACTICO (DEFENSA),Frecuencia centros: Centrar mas (Rojo) / Centrar menos a menudo (Verde)
+LATERAL,LATERAL PRACTICO (DEFENSA),Regate: Regatear mas (Rojo) / Regatear menos (Verde)
+LATERAL,LATERAL PRACTICO (DEFENSA),Disparos: Disparar mas (Rojo) / Disparar menos a menudo (Verde)
+LATERAL,LATERAL PRACTICO (DEFENSA),Riesgo en los pases: Tomar mas riesgos (Rojo) / Tomar menos riesgos (Verde)
+LATERAL,CARRILERO COMPLETO (APOYO),Mentalidad: Equilibrada
+LATERAL,CARRILERO COMPLETO (APOYO),Activar presion: Elegir una (Menos insistente / Equilibrado / Mas insistente)
+LATERAL,CARRILERO COMPLETO (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+LATERAL,CARRILERO COMPLETO (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+LATERAL,CARRILERO COMPLETO (APOYO),Marcar jugador / posicion: Elegible
+LATERAL,CARRILERO COMPLETO (APOYO),Subir mas: Verde
+LATERAL,CARRILERO COMPLETO (APOYO),Amplitud: Situarse mas cerrado (Rojo) / Abrirse a banda (Verde)
+LATERAL,CARRILERO COMPLETO (APOYO),Libertad de movimientos: Variar la posicion (Verde) / Mantener posicion (Rojo)
+LATERAL,CARRILERO COMPLETO (APOYO),Movimiento: Recortar hacia dentro / Abrirse con el balon (Elegibles)
+LATERAL,CARRILERO COMPLETO (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos) (Sujeto a Restriccion)
+LATERAL,CARRILERO COMPLETO (APOYO),Centrar desde: Centrar desde atras (Rojo) / Desde la cal (Elegible)
+LATERAL,CARRILERO COMPLETO (APOYO),Frecuencia centros: Centrar mas o menos a menudo (Elegible)
+LATERAL,CARRILERO COMPLETO (APOYO),Regate: Regatear mas / menos (Elegible)
+LATERAL,CARRILERO COMPLETO (APOYO),Disparos: Disparar mas / menos a menudo (Elegible)
+LATERAL,CARRILERO COMPLETO (APOYO),Riesgo en los pases: Tomar mas riesgos / menos riesgos (Elegible)
+LATERAL,CARRILERO COMPLETO (APOYO),Centrar hacia: Elegir entre 2º palo / Centro / 1er palo / Delantero obj.
+LATERAL,CARRILERO COMPLETO (ATAQUE),Mentalidad: Positiva
+LATERAL,CARRILERO COMPLETO (ATAQUE),Activar presion: Elegir una (Menos insistente / Equilibrado / Mas insistente)
+LATERAL,CARRILERO COMPLETO (ATAQUE),Marcajes: Marcajes mas ferreos (Elegible)
+LATERAL,CARRILERO COMPLETO (ATAQUE),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+LATERAL,CARRILERO COMPLETO (ATAQUE),Marcar jugador / posicion: Elegible
+LATERAL,CARRILERO COMPLETO (ATAQUE),Subir mas: Verde
+LATERAL,CARRILERO COMPLETO (ATAQUE),Amplitud: Situarse mas cerrado (Rojo) / Abrirse a banda (Verde)
+LATERAL,CARRILERO COMPLETO (ATAQUE),Libertad de movimientos: Variar la posicion (Verde) / Mantener posicion (Rojo)
+LATERAL,CARRILERO COMPLETO (ATAQUE),Movimiento: Recortar hacia dentro / Abrirse con el balon (Elegibles)
+LATERAL,CARRILERO COMPLETO (ATAQUE),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos) (Sujeto a Restriccion)
+LATERAL,CARRILERO COMPLETO (ATAQUE),Centrar desde: Centrar desde atras (Rojo) / Desde la cal (Verde)
+LATERAL,CARRILERO COMPLETO (ATAQUE),Frecuencia centros: Centrar mas o menos a menudo (Elegible)
+LATERAL,CARRILERO COMPLETO (ATAQUE),Regate: Regatear mas / menos (Elegible)
+LATERAL,CARRILERO COMPLETO (ATAQUE),Disparos: Disparar mas / menos a menudo (Elegible)
+LATERAL,CARRILERO COMPLETO (ATAQUE),Riesgo en los pases: Tomar mas riesgos / menos riesgos (Elegible)
+LATERAL,CARRILERO COMPLETO (ATAQUE),Centrar hacia: Elegir entre 2º palo / Centro / 1er palo / Delantero obj.
+LATERAL,CARRILERO INVERSO (DEFENSA),Mentalidad: Defensiva
+LATERAL,CARRILERO INVERSO (DEFENSA),Activar presion: Elegir una (Menos insistente / Equilibrada / Mas insistente)
+LATERAL,CARRILERO INVERSO (DEFENSA),Marcajes: Mas Ferreos (Elegible)
+LATERAL,CARRILERO INVERSO (DEFENSA),Entradas: Duro / Suave (Elegible)
+LATERAL,CARRILERO INVERSO (DEFENSA),Marcar jugador / posicion: Elegible
+LATERAL,CARRILERO INVERSO (DEFENSA),Subir mas: Rojo
+LATERAL,CARRILERO INVERSO (DEFENSA),Amplitud: Situarse mas cerrado (Verde) / Abrirse a banda (Rojo)
+LATERAL,CARRILERO INVERSO (DEFENSA),Libertad de movimientos: Mantener posicion (Verde) / Variar posicion (Rojo)
+LATERAL,CARRILERO INVERSO (DEFENSA),Movimiento: Recortar hacia dentro (Verde) / Abrirse con el balon (Rojo)
+LATERAL,CARRILERO INVERSO (DEFENSA),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos) (Sujeto a Restriccion)
+LATERAL,CARRILERO INVERSO (DEFENSA),Centrar desde (Atras / La cal): Todo Rojo
+LATERAL,CARRILERO INVERSO (DEFENSA),Frecuencia centros: Menos a menudo (Verde) / Mas a menudo (Rojo)
+LATERAL,CARRILERO INVERSO (DEFENSA),Regate: Regatear menos (Verde) / Regatear mas (Rojo)
+LATERAL,CARRILERO INVERSO (DEFENSA),Disparos a menudo: Mas / Menos (Elegible)
+LATERAL,CARRILERO INVERSO (DEFENSA),Riesgo en los pases: Tomar mas riesgos (Rojo) / Tomar menos (Elegible)
+LATERAL,CARRILERO INVERSO (APOYO),Mentalidad: Equilibrada
+LATERAL,CARRILERO INVERSO (APOYO),Activar presion: Elegir una (Menos insistente / Equilibrada / Mas insistente)
+LATERAL,CARRILERO INVERSO (APOYO),Marcajes: Mas Ferreos (Elegible)
+LATERAL,CARRILERO INVERSO (APOYO),Entradas: Duro / Suave (Elegible)
+LATERAL,CARRILERO INVERSO (APOYO),Marcar jugador / posicion: Elegible
+LATERAL,CARRILERO INVERSO (APOYO),Subir mas: Elegible
+LATERAL,CARRILERO INVERSO (APOYO),Amplitud: Situarse mas cerrado (Verde) / Abrirse a banda (Rojo)
+LATERAL,CARRILERO INVERSO (APOYO),Libertad de movimientos: Mantener posicion (Rojo) / Variar posicion (Verde)
+LATERAL,CARRILERO INVERSO (APOYO),Movimiento: Recortar hacia dentro (Verde) / Abrirse con el balon (Rojo)
+LATERAL,CARRILERO INVERSO (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos) (Sujeto a Restriccion)
+LATERAL,CARRILERO INVERSO (APOYO),Centrar desde (Atras / La cal): Todo Rojo
+LATERAL,CARRILERO INVERSO (APOYO),Frecuencia centros: Menos a menudo (Verde) / Mas a menudo (Rojo)
+LATERAL,CARRILERO INVERSO (APOYO),Regate: Mas / Menos (Elegible)
+LATERAL,CARRILERO INVERSO (APOYO),Disparos a menudo: Mas / Menos (Elegible)
+LATERAL,CARRILERO INVERSO (APOYO),Riesgo en los pases: Mas / Menos (Elegible)
+LATERAL,CARRILERO INVERSO (ATAQUE),Mentalidad: Positiva
+LATERAL,CARRILERO INVERSO (ATAQUE),Activar presion: Elegir una (Menos insistente / Equilibrada / Mas insistente)
+LATERAL,CARRILERO INVERSO (ATAQUE),Marcajes: Mas Ferreos (Elegible)
+LATERAL,CARRILERO INVERSO (ATAQUE),Entradas: Duro / Suave (Elegible)
+LATERAL,CARRILERO INVERSO (ATAQUE),Marcar jugador / posicion: Elegible
+LATERAL,CARRILERO INVERSO (ATAQUE),Subir mas: Verde
+LATERAL,CARRILERO INVERSO (ATAQUE),Amplitud: Situarse mas cerrado (Verde) / Abrirse a banda (Rojo)
+LATERAL,CARRILERO INVERSO (ATAQUE),Libertad de movimientos: Mantener posicion (Rojo) / Variar posicion (Verde)
+LATERAL,CARRILERO INVERSO (ATAQUE),Movimiento: Recortar hacia dentro (Verde) / Abrirse con el balon (Rojo)
+LATERAL,CARRILERO INVERSO (ATAQUE),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos) (Sujeto a Restriccion)
+LATERAL,CARRILERO INVERSO (ATAQUE),Centrar desde (Atras / La cal): Todo Rojo
+LATERAL,CARRILERO INVERSO (ATAQUE),Frecuencia centros: Menos a menudo (Verde) / Mas a menudo (Rojo)
+LATERAL,CARRILERO INVERSO (ATAQUE),Regate: Regatear mas (Verde) / Regatear menos (Rojo)
+LATERAL,CARRILERO INVERSO (ATAQUE),Disparos a menudo: Mas / Menos (Elegible)
+LATERAL,CARRILERO INVERSO (ATAQUE),Riesgo en los pases: Tomar mas riesgos (Verde) / Tomar menos (Rojo)
+LATERAL,CARRILERO INVERSO (AUTOMATICO),Mentalidad: Segun Mentalidad del Equipo
+LATERAL,CARRILERO INVERSO (AUTOMATICO),Activar presion: Elegir una (Menos insistente / Equilibrada / Mas insistente)
+LATERAL,CARRILERO INVERSO (AUTOMATICO),Marcajes: Mas Ferreos (Elegible)
+LATERAL,CARRILERO INVERSO (AUTOMATICO),Entradas: Duro / Suave (Elegible)
+LATERAL,CARRILERO INVERSO (AUTOMATICO),Marcar jugador / posicion: Elegible
+LATERAL,CARRILERO INVERSO (AUTOMATICO),Subir mas: Elegible
+LATERAL,CARRILERO INVERSO (AUTOMATICO),Amplitud: Situarse mas cerrado (Verde) / Abrirse a banda (Rojo)
+LATERAL,CARRILERO INVERSO (AUTOMATICO),Libertad de movimientos: Mantener posicion (Rojo) / Variar posicion (Verde)
+LATERAL,CARRILERO INVERSO (AUTOMATICO),Movimiento: Recortar hacia dentro (Verde) / Abrirse con el balon (Rojo)
+LATERAL,CARRILERO INVERSO (AUTOMATICO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos) (Sujeto a Restriccion)
+LATERAL,CARRILERO INVERSO (AUTOMATICO),Centrar desde (Atras / La cal): Todo Rojo
+LATERAL,CARRILERO INVERSO (AUTOMATICO),Frecuencia centros: Menos a menudo (Verde) / Mas a menudo (Rojo)
+LATERAL,CARRILERO INVERSO (AUTOMATICO),Regate: Mas / Menos (Elegible)
+LATERAL,CARRILERO INVERSO (AUTOMATICO),Disparos a menudo: Mas / Menos (Elegible)
+LATERAL,CARRILERO INVERSO (AUTOMATICO),Riesgo en los pases: Mas / Menos (Elegible)
+LATERAL,LATERAL INVERSO (DEFENSA),Mentalidad: Defensiva
+LATERAL,LATERAL INVERSO (DEFENSA),Activar presion: Elegir una (Menos insistente / Equilibrada / Mas insistente)
+LATERAL,LATERAL INVERSO (DEFENSA),Marcajes: Marcajes mas ferreos (Elegible)
+LATERAL,LATERAL INVERSO (DEFENSA),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+LATERAL,LATERAL INVERSO (DEFENSA),Marcar jugador/posicion especifico: Elegible
+LATERAL,LATERAL INVERSO (DEFENSA),Subir mas: Rojo
+LATERAL,LATERAL INVERSO (DEFENSA),Situarse mas cerrado: Verde. Abrirse a banda: Rojo
+LATERAL,LATERAL INVERSO (DEFENSA),Libertad de movimientos: Mantener posicion (Fijo Verde)
+LATERAL,LATERAL INVERSO (DEFENSA),Recortar hacia dentro: Elegible
+LATERAL,LATERAL INVERSO (DEFENSA),Abrirse con el balon: Elegible
+LATERAL,LATERAL INVERSO (DEFENSA),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos) (Sujeto a Restriccion)
+LATERAL,LATERAL INVERSO (DEFENSA),Centrar desde: Centrar desde atras / Centrar desde la cal (Elegibles)
+LATERAL,LATERAL INVERSO (DEFENSA),Frecuencia de los centros: Centrar mas o menos a menudo (Elegibles)
+LATERAL,LATERAL INVERSO (DEFENSA),Regate: Regatear mas (Rojo) / Regatear menos (Elegible)
+LATERAL,LATERAL INVERSO (DEFENSA),Disparos: Disparar mas o menos a menudo (Elegibles)
+LATERAL,LATERAL INVERSO (DEFENSA),Riesgo en los pases: Tomar mas o menos riesgos (Elegibles)
+LATERAL,LATERAL INVERSO (DEFENSA),Centrar hacia: Segundo palo / Centro / Primer palo / Delantero objetivo (Elegibles)
+MEDIOCENTRO,MEDIOCENTRO (DEFENSA),Mentalidad: Defensiva
+MEDIOCENTRO,MEDIOCENTRO (DEFENSA),Activar presion: Equilibrado / Mas insistente (Elegir una)
+MEDIOCENTRO,MEDIOCENTRO (DEFENSA),Marcajes: Marcajes mas ferreos (Elegible)
+MEDIOCENTRO,MEDIOCENTRO (DEFENSA),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+MEDIOCENTRO,MEDIOCENTRO (DEFENSA),Marcar jugador / posicion especifica: Elegibles
+MEDIOCENTRO,MEDIOCENTRO (DEFENSA),Subir mas: Rojo
+MEDIOCENTRO,MEDIOCENTRO (DEFENSA),Libertad de movimientos: Mantener posicion (Fijo Verde)
+MEDIOCENTRO,MEDIOCENTRO (DEFENSA),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos) (Regla B)
+MEDIOCENTRO,MEDIOCENTRO (DEFENSA),Regate: Regatear mas (Rojo) / Regatear menos (Verde)
+MEDIOCENTRO,MEDIOCENTRO (DEFENSA),Disparos: Disparar mas (Rojo) / Disparar menos (Verde)
+MEDIOCENTRO,MEDIOCENTRO (DEFENSA),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+MEDIOCENTRO,MEDIOCENTRO (APOYO),Mentalidad: Equilibrada
+MEDIOCENTRO,MEDIOCENTRO (APOYO),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegir una)
+MEDIOCENTRO,MEDIOCENTRO (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+MEDIOCENTRO,MEDIOCENTRO (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+MEDIOCENTRO,MEDIOCENTRO (APOYO),Marcar jugador / posicion especifica: Elegibles
+MEDIOCENTRO,MEDIOCENTRO (APOYO),Subir mas: Elegible
+MEDIOCENTRO,MEDIOCENTRO (APOYO),Libertad de movimientos: Mantener posicion (Elegible) (Regla A)
+MEDIOCENTRO,MEDIOCENTRO (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos) (Regla B)
+MEDIOCENTRO,MEDIOCENTRO (APOYO),Regate: Regatear mas o menos (Elegible)
+MEDIOCENTRO,MEDIOCENTRO (APOYO),Disparos: Disparar mas / menos a menudo (Elegible)
+MEDIOCENTRO,MEDIOCENTRO (APOYO),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+MEDIOCENTRO,PIVOTE ORGANIZADOR (DEFENSA),Mentalidad: Defensiva
+MEDIOCENTRO,PIVOTE ORGANIZADOR (DEFENSA),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegir una)
+MEDIOCENTRO,PIVOTE ORGANIZADOR (DEFENSA),Marcajes: Marcajes mas ferreos (Elegible)
+MEDIOCENTRO,PIVOTE ORGANIZADOR (DEFENSA),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+MEDIOCENTRO,PIVOTE ORGANIZADOR (DEFENSA),Marcar jugador / posicion especifica: Elegibles
+MEDIOCENTRO,PIVOTE ORGANIZADOR (DEFENSA),Subir mas: Rojo
+MEDIOCENTRO,PIVOTE ORGANIZADOR (DEFENSA),Libertad de movimientos: Mantener posicion (Fijo Verde) / Variar posicion (Rojo)
+MEDIOCENTRO,PIVOTE ORGANIZADOR (DEFENSA),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+MEDIOCENTRO,PIVOTE ORGANIZADOR (DEFENSA),Regate: Regatear mas (Rojo) / Regatear menos (Verde)
+MEDIOCENTRO,PIVOTE ORGANIZADOR (DEFENSA),Disparos: Disparar mas (Rojo) / Disparar menos (Verde)
+MEDIOCENTRO,PIVOTE ORGANIZADOR (DEFENSA),Riesgo en los pases: Tomar mas riesgos (Elegible) / Tomar menos (Rojo)
+MEDIOCENTRO,PIVOTE ORGANIZADOR (APOYO),Mentalidad: Equilibrada
+MEDIOCENTRO,PIVOTE ORGANIZADOR (APOYO),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegir una)
+MEDIOCENTRO,PIVOTE ORGANIZADOR (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+MEDIOCENTRO,PIVOTE ORGANIZADOR (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+MEDIOCENTRO,PIVOTE ORGANIZADOR (APOYO),Marcar jugador / posicion especifica: Elegibles
+MEDIOCENTRO,PIVOTE ORGANIZADOR (APOYO),Subir mas: Rojo
+MEDIOCENTRO,PIVOTE ORGANIZADOR (APOYO),Libertad de movimientos: Mantener posicion (Fijo Verde) / Variar posicion (Rojo)
+MEDIOCENTRO,PIVOTE ORGANIZADOR (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+MEDIOCENTRO,PIVOTE ORGANIZADOR (APOYO),Regate: Regatear mas o menos (Elegible)
+MEDIOCENTRO,PIVOTE ORGANIZADOR (APOYO),Disparos: Disparar mas (Rojo) / Disparar menos (Verde)
+MEDIOCENTRO,PIVOTE ORGANIZADOR (APOYO),Riesgo en los pases: Tomar mas riesgos (Verde) / Tomar menos (Rojo)
+MEDIOCENTRO,CENTROCAMPISTA RECUPERADOR (DEFENSA),Mentalidad: Defensiva
+MEDIOCENTRO,CENTROCAMPISTA RECUPERADOR (DEFENSA),Activar presion: Equilibrado (Elegible)
+MEDIOCENTRO,CENTROCAMPISTA RECUPERADOR (DEFENSA),Marcajes: Marcajes mas ferreos (Elegible)
+MEDIOCENTRO,CENTROCAMPISTA RECUPERADOR (DEFENSA),Entradas: Entrar mas duro (Verde) / Suavizar entradas (Rojo)
+MEDIOCENTRO,CENTROCAMPISTA RECUPERADOR (DEFENSA),Marcar jugador / posicion especifica: Elegibles
+MEDIOCENTRO,CENTROCAMPISTA RECUPERADOR (DEFENSA),Subir mas: Rojo
+MEDIOCENTRO,CENTROCAMPISTA RECUPERADOR (DEFENSA),Libertad de movimientos: Mantener posicion (Verde)
+MEDIOCENTRO,CENTROCAMPISTA RECUPERADOR (DEFENSA),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+MEDIOCENTRO,CENTROCAMPISTA RECUPERADOR (DEFENSA),Regate: Regatear mas (Rojo) / Regatear menos (Verde)
+MEDIOCENTRO,CENTROCAMPISTA RECUPERADOR (DEFENSA),Disparos: Disparar mas (Rojo) / Disparar menos (Verde)
+MEDIOCENTRO,CENTROCAMPISTA RECUPERADOR (DEFENSA),Riesgo en los pases: Tomar mas riesgos (Rojo) / Tomar menos riesgos (Verde) (No aplica regla)
+MEDIOCENTRO,CENTROCAMPISTA RECUPERADOR (APOYO),Mentalidad: Equilibrada
+MEDIOCENTRO,CENTROCAMPISTA RECUPERADOR (APOYO),Activar presion: Equilibrado (Elegible)
+MEDIOCENTRO,CENTROCAMPISTA RECUPERADOR (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+MEDIOCENTRO,CENTROCAMPISTA RECUPERADOR (APOYO),Entradas: Entrar mas duro (Verde) / Suavizar entradas (Rojo)
+MEDIOCENTRO,CENTROCAMPISTA RECUPERADOR (APOYO),Marcar jugador / posicion especifica: Elegibles
+MEDIOCENTRO,CENTROCAMPISTA RECUPERADOR (APOYO),Subir mas: Rojo
+MEDIOCENTRO,CENTROCAMPISTA RECUPERADOR (APOYO),Libertad de movimientos: Elegible
+MEDIOCENTRO,CENTROCAMPISTA RECUPERADOR (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+MEDIOCENTRO,CENTROCAMPISTA RECUPERADOR (APOYO),Regate: Regatear mas o menos (Elegible)
+MEDIOCENTRO,CENTROCAMPISTA RECUPERADOR (APOYO),Disparos: Disparar mas o menos (Elegible)
+MEDIOCENTRO,CENTROCAMPISTA RECUPERADOR (APOYO),Riesgo en los pases: Tomar mas o menos riesgos (Elegible) (Regla)
+MEDIOCENTRO,PIVOTE DEFENSIVO (DEFENSA),Mentalidad: Defensiva
+MEDIOCENTRO,PIVOTE DEFENSIVO (DEFENSA),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegir una)
+MEDIOCENTRO,PIVOTE DEFENSIVO (DEFENSA),Marcajes: Marcajes mas ferreos (Elegible)
+MEDIOCENTRO,PIVOTE DEFENSIVO (DEFENSA),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+MEDIOCENTRO,PIVOTE DEFENSIVO (DEFENSA),Marcar jugador / posicion especifica: Elegibles
+MEDIOCENTRO,PIVOTE DEFENSIVO (DEFENSA),Subir mas: Rojo
+MEDIOCENTRO,PIVOTE DEFENSIVO (DEFENSA),Libertad de movimientos: Mantener posicion (Fijo Verde)
+MEDIOCENTRO,PIVOTE DEFENSIVO (DEFENSA),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+MEDIOCENTRO,PIVOTE DEFENSIVO (DEFENSA),Regate: Regatear mas (Rojo) / Regatear menos (Verde)
+MEDIOCENTRO,PIVOTE DEFENSIVO (DEFENSA),Disparos: Disparar mas a menudo (Rojo) / Disparar menos a menudo (Verde)
+MEDIOCENTRO,PIVOTE DEFENSIVO (DEFENSA),Riesgo en los pases: Tomar mas riesgos (Rojo) / Tomar menos riesgos (Verde) (No aplica regla)
+MEDIOCENTRO,MEDIO CIERRE (DEFENSA),Mentalidad: Defensiva
+MEDIOCENTRO,MEDIO CIERRE (DEFENSA),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegir una)
+MEDIOCENTRO,MEDIO CIERRE (DEFENSA),Marcajes: Marcajes mas ferreos (Elegible)
+MEDIOCENTRO,MEDIO CIERRE (DEFENSA),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+MEDIOCENTRO,MEDIO CIERRE (DEFENSA),Marcar jugador / posicion especifica: Elegible
+MEDIOCENTRO,MEDIO CIERRE (DEFENSA),Subir mas: Rojo
+MEDIOCENTRO,MEDIO CIERRE (DEFENSA),Libertad de movimientos: Mantener posicion (Fijo Verde)
+MEDIOCENTRO,MEDIO CIERRE (DEFENSA),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+MEDIOCENTRO,MEDIO CIERRE (DEFENSA),Regate: Regatear mas (Rojo) / Regatear menos (Verde)
+MEDIOCENTRO,MEDIO CIERRE (DEFENSA),Disparos: Disparar mas o menos a menudo (Elegible)
+MEDIOCENTRO,MEDIO CIERRE (DEFENSA),Riesgo en los pases: Tomar mas o menos riesgos (Elegible) (Regla)
+MEDIOCENTRO,REGISTA (APOYO),Mentalidad: Equilibrada
+MEDIOCENTRO,REGISTA (APOYO),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegir una)
+MEDIOCENTRO,REGISTA (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+MEDIOCENTRO,REGISTA (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+MEDIOCENTRO,REGISTA (APOYO),Marcar jugador / posicion especifica: Elegible
+MEDIOCENTRO,REGISTA (APOYO),Subir mas: Elegible
+MEDIOCENTRO,REGISTA (APOYO),Libertad de movimientos: Mantener posicion (Rojo) / Variar la posicion (Verde)
+MEDIOCENTRO,REGISTA (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+MEDIOCENTRO,REGISTA (APOYO),Regate: Regatear mas o menos (Elegible)
+MEDIOCENTRO,REGISTA (APOYO),Disparos: Disparar mas o menos a menudo (Elegible)
+MEDIOCENTRO,REGISTA (APOYO),Riesgo en los pases: Tomar mas riesgos (Verde) / Tomar menos riesgos (Rojo) (No aplica regla)
+MEDIOCENTRO,ORGANIZADOR ITINERANTE (APOYO),Mentalidad: Equilibrada
+MEDIOCENTRO,ORGANIZADOR ITINERANTE (APOYO),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegir una)
+MEDIOCENTRO,ORGANIZADOR ITINERANTE (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+MEDIOCENTRO,ORGANIZADOR ITINERANTE (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+MEDIOCENTRO,ORGANIZADOR ITINERANTE (APOYO),Marcar jugador / posicion especifica: Elegible
+MEDIOCENTRO,ORGANIZADOR ITINERANTE (APOYO),Subir mas: Rojo
+MEDIOCENTRO,ORGANIZADOR ITINERANTE (APOYO),Moverse entre lineas: Elegible
+MEDIOCENTRO,ORGANIZADOR ITINERANTE (APOYO),Libertad de movimientos: Mantener posicion (Rojo) / Variar la posicion (Verde)
+MEDIOCENTRO,ORGANIZADOR ITINERANTE (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+MEDIOCENTRO,ORGANIZADOR ITINERANTE (APOYO),Regate: Regatear mas o menos (Elegible)
+MEDIOCENTRO,ORGANIZADOR ITINERANTE (APOYO),Disparos: Disparar mas o menos a menudo (Elegible)
+MEDIOCENTRO,ORGANIZADOR ITINERANTE (APOYO),Riesgo en los pases: Tomar mas riesgos (Verde) / Tomar menos riesgos (Rojo)
+MEDIOCENTRO,ORGANIZADOR ITINERANTE (APOYO),Frecuencia de centros: Centrar mas a menudo (Rojo)
+CENTROCAMPISTA,CENTROCAMPISTA (DEFENSA),Mentalidad: Defensiva
+CENTROCAMPISTA,CENTROCAMPISTA (DEFENSA),Activar presion: Equilibrado o Mas insistente (Elegir una)
+CENTROCAMPISTA,CENTROCAMPISTA (DEFENSA),Marcajes: Marcajes mas ferreos (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (DEFENSA),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (DEFENSA),Marcar jugador / posicion especifica: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA (DEFENSA),Subir mas: Rojo
+CENTROCAMPISTA,CENTROCAMPISTA (DEFENSA),Abrirse a banda: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA (DEFENSA),Moverse entre lineas: Rojo
+CENTROCAMPISTA,CENTROCAMPISTA (DEFENSA),Libertad de movimientos: Mantener posicion (Verde) / Variar la posicion (Rojo)
+CENTROCAMPISTA,CENTROCAMPISTA (DEFENSA),Abrirse con el balon: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA (DEFENSA),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+CENTROCAMPISTA,CENTROCAMPISTA (DEFENSA),Regate: Regatear mas (Rojo) / Regatear menos (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (DEFENSA),Disparos: Disparar mas o menos a menudo (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (DEFENSA),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (APOYO),Mentalidad: Equilibrada
+CENTROCAMPISTA,CENTROCAMPISTA (APOYO),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegir una)
+CENTROCAMPISTA,CENTROCAMPISTA (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (APOYO),Marcar jugador / posicion especifica: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA (APOYO),Subir mas: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA (APOYO),Abrirse a banda: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA (APOYO),Moverse entre lineas: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA (APOYO),Libertad de movimientos: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA (APOYO),Abrirse con el balon: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+CENTROCAMPISTA,CENTROCAMPISTA (APOYO),Frecuencia de los centros: Centrar mas o menos a menudo (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (APOYO),Regate: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA (APOYO),Disparos: Disparar mas o menos a menudo (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (APOYO),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (APOYO),Centrar hacia: 2º palo / Centro / 1er palo / Delantero objetivo (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (ATAQUE),Mentalidad: Ofensiva
+CENTROCAMPISTA,CENTROCAMPISTA (ATAQUE),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegir una)
+CENTROCAMPISTA,CENTROCAMPISTA (ATAQUE),Marcajes: Marcajes mas ferreos (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (ATAQUE),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (ATAQUE),Marcar jugador / posicion especifica: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA (ATAQUE),Subir mas: Verde (Fijo)
+CENTROCAMPISTA,CENTROCAMPISTA (ATAQUE),Abrirse a banda: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA (ATAQUE),Moverse entre lineas: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA (ATAQUE),Libertad de movimientos: Mantener posicion (Rojo) / Variar posicion (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (ATAQUE),Abrirse con el balon: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA (ATAQUE),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+CENTROCAMPISTA,CENTROCAMPISTA (ATAQUE),Frecuencia de los centros: Centrar mas o menos a menudo (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (ATAQUE),Regate: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA (ATAQUE),Disparos: Disparar mas o menos a menudo (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (ATAQUE),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (ATAQUE),Centrar hacia: 2º palo / Centro / 1er palo / Delantero objetivo (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (AUTOMATICO),Mentalidad: Variable (se ajusta a la del equipo)
+CENTROCAMPISTA,CENTROCAMPISTA (AUTOMATICO),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegir una)
+CENTROCAMPISTA,CENTROCAMPISTA (AUTOMATICO),Marcajes: Marcajes mas ferreos (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (AUTOMATICO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (AUTOMATICO),Marcar jugador / posicion especifica: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA (AUTOMATICO),Subir mas: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA (AUTOMATICO),Abrirse a banda: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA (AUTOMATICO),Moverse entre lineas: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA (AUTOMATICO),Libertad de movimientos: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA (AUTOMATICO),Abrirse con el balon: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA (AUTOMATICO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+CENTROCAMPISTA,CENTROCAMPISTA (AUTOMATICO),Frecuencia de los centros: Centrar mas o menos a menudo (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (AUTOMATICO),Regate: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA (AUTOMATICO),Disparos: Disparar mas o menos a menudo (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (AUTOMATICO),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA (AUTOMATICO),Centrar hacia: 2º palo / Centro / 1er palo / Delantero objetivo (Elegible)
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (DEFENSA),Mentalidad: Defensiva
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (DEFENSA),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegir una)
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (DEFENSA),Marcajes: Marcajes mas ferreos (Elegible)
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (DEFENSA),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (DEFENSA),Marcar jugador / posicion especifica: Elegibles
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (DEFENSA),Subir mas: Rojo
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (DEFENSA),Abrirse a banda: Elegible
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (DEFENSA),Libertad de movimientos: Mantener posicion (Fijo Verde) / Variar posicion (Rojo)
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (DEFENSA),Abrirse a banda (jugador): Elegible
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (DEFENSA),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (DEFENSA),Regate: Regatear mas (Rojo) / Regatear menos (Verde)
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (DEFENSA),Disparos: Disparar mas (Rojo) / Disparar menos (Verde)
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (DEFENSA),Riesgo en los pases: Tomar mas riesgos (Elegible) / Tomar menos (Rojo)
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (APOYO),Mentalidad: Equilibrada
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (APOYO),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegir una)
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (APOYO),Marcar jugador / posicion especifica: Elegibles
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (APOYO),Subir mas: Rojo
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (APOYO),Abrirse a banda: Elegible
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (APOYO),Libertad de movimientos: Mantener posicion (Fijo Verde) / Variar posicion (Rojo)
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (APOYO),Abrirse a banda (jugador): Elegible
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (APOYO),Frecuencia de los centros: Centrar mas o menos a menudo (Elegible)
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (APOYO),Regate: Regatear mas o menos (Elegible)
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (APOYO),Disparos: Disparar mas (Rojo) / Disparar menos (Verde)
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (APOYO),Riesgo en los pases: Tomar mas riesgos (Verde) / Tomar menos (Rojo)
+CENTROCAMPISTA,PIVOTE ORGANIZADOR (MC) (APOYO),Centrar hacia: 2º palo / Centro / 1er palo / Delantero objetivo (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA TODOTERRENO (APOYO),Mentalidad: Equilibrada
+CENTROCAMPISTA,CENTROCAMPISTA TODOTERRENO (APOYO),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegir una)
+CENTROCAMPISTA,CENTROCAMPISTA TODOTERRENO (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA TODOTERRENO (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA TODOTERRENO (APOYO),Marcar jugador / posicion especifica: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA TODOTERRENO (APOYO),Subir mas: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA TODOTERRENO (APOYO),Amplitud: Abrirse a banda (Elegible si aplica regla)
+CENTROCAMPISTA,CENTROCAMPISTA TODOTERRENO (APOYO),Moverse entre lineas: Elegible (si aplica regla)
+CENTROCAMPISTA,CENTROCAMPISTA TODOTERRENO (APOYO),Libertad de movimientos: Variar la posicion (Verde) / Mantener posicion (Rojo no aplica regla)
+CENTROCAMPISTA,CENTROCAMPISTA TODOTERRENO (APOYO),Movimiento: Abrirse con el balon (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA TODOTERRENO (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+CENTROCAMPISTA,CENTROCAMPISTA TODOTERRENO (APOYO),Frecuencia de los centros: Centrar mas / menos a menudo (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA TODOTERRENO (APOYO),Regate: Regatear mas o menos (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA TODOTERRENO (APOYO),Disparos: Disparar mas o menos a menudo (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA TODOTERRENO (APOYO),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA TODOTERRENO (APOYO),Centrar hacia: 1er palo / Centro / 2º palo / Delantero objetivo (Elegir una)
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (APOYO),Mentalidad: Equilibrada
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (APOYO),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegir una)
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (APOYO),Marcar jugador / posicion especifica: Elegible
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (APOYO),Subir mas: Rojo (Fijo)
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (APOYO),Amplitud (Abrirse a banda): Elegible
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (APOYO),Libertad de movimientos: Variar / mantener posicion (Elegibles)
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (APOYO),Movimiento (Abrirse con el balon): Elegible
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (APOYO),Frecuencia de los centros: Centrar mas / menos a menudo (Elegible)
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (APOYO),Regate: Regatear mas / menos (Elegible)
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (APOYO),Disparos: Disparar mas a menudo (Roja) / Disparar menos a menudo (Verde)
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (APOYO),Riesgo en los pases: Tomar mas riesgos (Verde) / Tomar menos riesgos (Rojo)
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (APOYO),Centrar hacia: 1er palo / Centro / 2º palo / Delantero objetivo (Elegir una)
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (ATAQUE),Mentalidad: Ofensiva
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (ATAQUE),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegir una)
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (ATAQUE),Marcajes: Marcajes mas ferreos (Elegible)
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (ATAQUE),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (ATAQUE),Marcar jugador / posicion especifica: Elegible
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (ATAQUE),Subir mas: Elegible
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (ATAQUE),Amplitud (Abrirse a banda): Elegible
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (ATAQUE),Libertad de movimientos: Variar / mantener posicion (Elegibles)
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (ATAQUE),Movimiento (Abrirse con el balon): Elegible
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (ATAQUE),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (ATAQUE),Frecuencia de los centros: Centrar mas / menos a menudo (Elegible)
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (ATAQUE),Regate: Regatear mas (Verde) / Regatear menos (Rojo)
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (ATAQUE),Disparos: Disparar mas a menudo (Roja) / Disparar menos a menudo (Verde)
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (ATAQUE),Riesgo en los pases: Tomar mas riesgos (Verde) / Tomar menos riesgos (Rojo)
+CENTROCAMPISTA,ORGANIZADOR ADELANTADO (ATAQUE),Centrar hacia: 1er palo / Centro / 2º palo / Delantero objetivo (Elegir una)
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (DEFENSA),Mentalidad: Defensiva
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (DEFENSA),Activar presion: Equilibrado (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (DEFENSA),Marcajes: Marcajes mas ferreos (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (DEFENSA),Entradas: Entrar mas duro (Verde) / Suavizar entradas (Rojo)
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (DEFENSA),Marcar jugador / posicion especifica: Elegibles
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (DEFENSA),Subir mas: Rojo
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (DEFENSA),Abrirse a banda: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (DEFENSA),Libertad de movimientos: Mantener posicion (Verde) / Variar posicion (Roja)
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (DEFENSA),Abrirse con el balon: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (DEFENSA),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (DEFENSA),Regate: Regatear mas (Rojo) / Regatear menos (Verde)
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (DEFENSA),Disparos: Disparar mas (Rojo) / Disparar menos (Verde)
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (DEFENSA),Riesgo en los pases: Tomar mas riesgos (Rojo) / Tomar menos riesgos (Verde) (No aplica regla)
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (APOYO),Mentalidad: Equilibrada
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (APOYO),Activar presion: Equilibrado (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (APOYO),Entradas: Entrar mas duro (Verde) / Suavizar entradas (Rojo)
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (APOYO),Marcar jugador / posicion especifica: Elegibles
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (APOYO),Subir mas: Rojo
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (APOYO),Abrirse a banda: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (APOYO),Libertad de movimientos: Mantener posicion (Elegible) / Variar posicion (Roja)
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (APOYO),Abrirse con el balon: Elegible
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (APOYO),Regate: Regatear mas o menos (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (APOYO),Disparos: Disparar mas o menos (Elegible)
+CENTROCAMPISTA,CENTROCAMPISTA RECUPERADOR (CRP) (APOYO),Riesgo en los pases: Tomar mas o menos riesgos (Elegible) (Regla)
+CENTROCAMPISTA,ORGANIZADOR ITINERANTE (MC) (APOYO),Mentalidad: Equilibrada
+CENTROCAMPISTA,ORGANIZADOR ITINERANTE (MC) (APOYO),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegir una)
+CENTROCAMPISTA,ORGANIZADOR ITINERANTE (MC) (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+CENTROCAMPISTA,ORGANIZADOR ITINERANTE (MC) (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+CENTROCAMPISTA,ORGANIZADOR ITINERANTE (MC) (APOYO),Marcar jugador / posicion especifica: Elegible
+CENTROCAMPISTA,ORGANIZADOR ITINERANTE (MC) (APOYO),Subir mas: Rojo
+CENTROCAMPISTA,ORGANIZADOR ITINERANTE (MC) (APOYO),Amplitud (Abrirse a banda): Rojo
+CENTROCAMPISTA,ORGANIZADOR ITINERANTE (MC) (APOYO),Moverse entre lineas: Elegible
+CENTROCAMPISTA,ORGANIZADOR ITINERANTE (MC) (APOYO),Libertad de movimientos: Variar la posicion (Verde) / Mantener posicion (Roja)
+CENTROCAMPISTA,ORGANIZADOR ITINERANTE (MC) (APOYO),Movimiento (Abrirse con el balon): Elegible
+CENTROCAMPISTA,ORGANIZADOR ITINERANTE (MC) (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+CENTROCAMPISTA,ORGANIZADOR ITINERANTE (MC) (APOYO),Frecuencia de los centros: Centrar mas / menos a menudo (Elegible)
+CENTROCAMPISTA,ORGANIZADOR ITINERANTE (MC) (APOYO),Regate: Regatear mas / menos (Elegible)
+CENTROCAMPISTA,ORGANIZADOR ITINERANTE (MC) (APOYO),Disparos: Disparar mas o menos a menudo (Elegible)
+CENTROCAMPISTA,ORGANIZADOR ITINERANTE (MC) (APOYO),Riesgo en los pases: Tomar mas riesgos (Verde) / Tomar menos riesgos (Rojo)
+CENTROCAMPISTA,ORGANIZADOR ITINERANTE (MC) (APOYO),Centros hacia: 1er palo / Centro / 2º palo / Delantero objetivo (Elegir solo uno)
+CENTROCAMPISTA,MEZZALA (MC) (APOYO),Mentalidad: Equilibrada
+CENTROCAMPISTA,MEZZALA (MC) (APOYO),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegir una)
+CENTROCAMPISTA,MEZZALA (MC) (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+CENTROCAMPISTA,MEZZALA (MC) (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+CENTROCAMPISTA,MEZZALA (MC) (APOYO),Marcar jugador / posicion especifica: Elegible
+CENTROCAMPISTA,MEZZALA (MC) (APOYO),Subir mas: Verde
+CENTROCAMPISTA,MEZZALA (MC) (APOYO),Abrirse a banda: Verde
+CENTROCAMPISTA,MEZZALA (MC) (APOYO),Moverse entre lineas: Verde
+CENTROCAMPISTA,MEZZALA (MC) (APOYO),Libertad de movimientos: Variar la posicion (Verde) / Mantener posicion (Rojo)
+CENTROCAMPISTA,MEZZALA (MC) (APOYO),Abrirse con el balon: Elegible
+CENTROCAMPISTA,MEZZALA (MC) (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+CENTROCAMPISTA,MEZZALA (MC) (APOYO),Frecuencia de los centros: Centrar mas / menos a menudo (Elegible)
+CENTROCAMPISTA,MEZZALA (MC) (APOYO),Regate: Regatear mas / menos (Elegible)
+CENTROCAMPISTA,MEZZALA (MC) (APOYO),Disparos: Disparar mas / menos a menudo (Elegible)
+CENTROCAMPISTA,MEZZALA (MC) (APOYO),Riesgo en los pases: Tomar mas / menos riesgos (Elegible)
+CENTROCAMPISTA,MEZZALA (MC) (APOYO),Centros hacia: 1er palo / Centro / 2º palo / Delantero objetivo (Elegir solo uno)
+CENTROCAMPISTA,MEZZALA (MC) (ATAQUE),Mentalidad: Ofensiva
+CENTROCAMPISTA,MEZZALA (MC) (ATAQUE),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegir una)
+CENTROCAMPISTA,MEZZALA (MC) (ATAQUE),Marcajes: Marcajes mas ferreos (Elegible)
+CENTROCAMPISTA,MEZZALA (MC) (ATAQUE),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+CENTROCAMPISTA,MEZZALA (MC) (ATAQUE),Marcar jugador / posicion especifica: Elegible
+CENTROCAMPISTA,MEZZALA (MC) (ATAQUE),Subir mas: Verde
+CENTROCAMPISTA,MEZZALA (MC) (ATAQUE),Abrirse a banda: Verde
+CENTROCAMPISTA,MEZZALA (MC) (ATAQUE),Moverse entre lineas: Verde
+CENTROCAMPISTA,MEZZALA (MC) (ATAQUE),Libertad de movimientos: Variar la posicion (Verde) / Mantener posicion (Rojo)
+CENTROCAMPISTA,MEZZALA (MC) (ATAQUE),Abrirse con el balon: Elegible
+CENTROCAMPISTA,MEZZALA (MC) (ATAQUE),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+CENTROCAMPISTA,MEZZALA (MC) (ATAQUE),Frecuencia de los centros: Centrar mas / menos a menudo (Elegible)
+CENTROCAMPISTA,MEZZALA (MC) (ATAQUE),Regate: Regatear mas / menos (Elegible)
+CENTROCAMPISTA,MEZZALA (MC) (ATAQUE),Disparos: Disparar mas / menos a menudo (Elegible)
+CENTROCAMPISTA,MEZZALA (MC) (ATAQUE),Riesgo en los pases: Tomar mas riesgos (Verde) / Tomar menos riesgos (Rojo)
+CENTROCAMPISTA,MEZZALA (MC) (ATAQUE),Centros hacia: 1er palo / Centro / 2º palo / Delantero objetivo (Elegir solo uno)
+CENTROCAMPISTA,INTERIOR MIXTO (APOYO),Mentalidad: Equilibrada
+CENTROCAMPISTA,INTERIOR MIXTO (APOYO),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegir una)
+CENTROCAMPISTA,INTERIOR MIXTO (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+CENTROCAMPISTA,INTERIOR MIXTO (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+CENTROCAMPISTA,INTERIOR MIXTO (APOYO),Marcar jugador / posicion especifica: Elegible
+CENTROCAMPISTA,INTERIOR MIXTO (APOYO),Subir mas: Elegible
+CENTROCAMPISTA,INTERIOR MIXTO (APOYO),Amplitud (Abrirse a banda): Verde
+CENTROCAMPISTA,INTERIOR MIXTO (APOYO),Libertad de movimientos: Mantener posicion / Variar la posicion (Rojo)
+CENTROCAMPISTA,INTERIOR MIXTO (APOYO),Abrirse con el balon: Elegible
+CENTROCAMPISTA,INTERIOR MIXTO (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+CENTROCAMPISTA,INTERIOR MIXTO (APOYO),Frecuencia centros: Centrar mas / menos a menudo (Elegible)
+CENTROCAMPISTA,INTERIOR MIXTO (APOYO),Regate: Regatear mas / menos (Rojo)
+CENTROCAMPISTA,INTERIOR MIXTO (APOYO),Disparos: Disparar mas o menos a menudo (Elegible)
+CENTROCAMPISTA,INTERIOR MIXTO (APOYO),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+CENTROCAMPISTA,INTERIOR MIXTO (APOYO),Centrar hacia: 1er palo / Centro / 2º palo / Delantero objetivo (Elegir solo uno)
+MEDIAPUNTA,EXTREMO (APOYO),Mentalidad: Ofensiva
+MEDIAPUNTA,EXTREMO (APOYO),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegir una)
+MEDIAPUNTA,EXTREMO (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+MEDIAPUNTA,EXTREMO (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+MEDIAPUNTA,EXTREMO (APOYO),Marcar jugador / posicion especifica: Elegible
+MEDIAPUNTA,EXTREMO (APOYO),Subir mas: Elegible
+MEDIAPUNTA,EXTREMO (APOYO),Amplitud: Abrirse a banda (Verde) / Situarse cerrado (Rojo)
+MEDIAPUNTA,EXTREMO (APOYO),Libertad de movimientos: Mantener / variar posicion (Elegible)
+MEDIAPUNTA,EXTREMO (APOYO),Movimiento con balon: Abrirse con el balon / Recortar hacia dentro (Elegible)
+MEDIAPUNTA,EXTREMO (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+MEDIAPUNTA,EXTREMO (APOYO),Centrar desde: Atras / la cal (Elegible)
+MEDIAPUNTA,EXTREMO (APOYO),Frecuencia centros: Centrar mas a menudo (Verde) / Centrar menos a menudo (Rojo)
+MEDIAPUNTA,EXTREMO (APOYO),Regate: Regatear mas (Verde) / Regatear menos (Rojo)
+MEDIAPUNTA,EXTREMO (APOYO),Disparos: Disparar mas o menos a menudo (Elegible)
+MEDIAPUNTA,EXTREMO (APOYO),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+MEDIAPUNTA,EXTREMO (APOYO),Centrar hacia: 1er palo / Centro / 2º palo / Delantero objetivo (Elegir solo uno)
+MEDIAPUNTA,EXTREMO (ATAQUE),Mentalidad: Ofensiva
+MEDIAPUNTA,EXTREMO (ATAQUE),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegir una)
+MEDIAPUNTA,EXTREMO (ATAQUE),Marcajes: Marcajes mas ferreos (Elegible)
+MEDIAPUNTA,EXTREMO (ATAQUE),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+MEDIAPUNTA,EXTREMO (ATAQUE),Marcar jugador / posicion especifica: Elegible
+MEDIAPUNTA,EXTREMO (ATAQUE),Subir mas: Verde
+MEDIAPUNTA,EXTREMO (ATAQUE),Amplitud: Abrirse a banda (Verde) / Situarse cerrado (Rojo)
+MEDIAPUNTA,EXTREMO (ATAQUE),Libertad de movimientos: Mantener posicion (Rojo) / Variar posicion (Elegible)
+MEDIAPUNTA,EXTREMO (ATAQUE),Movimiento con balon: Abrirse con el balon / Recortar hacia dentro (Elegible)
+MEDIAPUNTA,EXTREMO (ATAQUE),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+MEDIAPUNTA,EXTREMO (ATAQUE),Centrar desde: Atras (Rojo) / la cal (Verde)
+MEDIAPUNTA,EXTREMO (ATAQUE),Frecuencia centros: Centrar mas a menudo (Verde) / Centrar menos a menudo (Rojo)
+MEDIAPUNTA,EXTREMO (ATAQUE),Regate: Regatear mas (Verde) / Regatear menos (Rojo)
+MEDIAPUNTA,EXTREMO (ATAQUE),Disparos: Disparar mas o menos a menudo (Elegible)
+MEDIAPUNTA,EXTREMO (ATAQUE),Riesgo en los pases: Tomar mas riesgos (Rojo) / Tomar menos riesgos (Elegible)
+MEDIAPUNTA,EXTREMO (ATAQUE),Centrar hacia: 1er palo / Centro / 2º palo / Delantero objetivo (Elegir solo uno)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (APOYO),Mentalidad: Ofensiva
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (APOYO),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegible)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (APOYO),Marcar jugador / posicion especifica: Elegible
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (APOYO),Subir mas: Rojo
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (APOYO),Amplitud: Situarse mas cerrado (Elegible) / Abrirse a banda (Elegible)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (APOYO),Libertad de movimientos: Variar la posicion / Mantener posicion (Elegible)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (APOYO),Movimiento con balon: Recortar hacia dentro (Verde) / Abrirse con el balon (Rojo)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (APOYO),Posesion: Aguantar el balon (Elegible)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (APOYO),Centrar desde: Atras / la cal (Elegible)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (APOYO),Frecuencia centros: Centrar mas a menudo (Rojo) / Centrar menos a menudo (Verde)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (APOYO),Regate: Regatear mas / menos (Elegible)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (APOYO),Disparos: Disparar mas a menudo (Rojo) / Disparar menos a menudo (Verde)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (APOYO),Riesgo en los pases: Tomar mas riesgos (Verde) / Tomar menos riesgos (Rojo)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (APOYO),Centrar hacia: 1er palo / Centro / 2º palo / Delantero objetivo (Elegir solo uno)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (ATAQUE),Mentalidad: Ofensiva
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (ATAQUE),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegible)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (ATAQUE),Marcajes: Marcajes mas ferreos (Elegible)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (ATAQUE),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (ATAQUE),Marcar jugador / posicion especifica: Elegible
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (ATAQUE),Subir mas: Elegible
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (ATAQUE),Amplitud: Situarse mas cerrado (Elegible) / Abrirse a banda (Elegible)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (ATAQUE),Libertad de movimientos: Variar la posicion / Mantener posicion (Elegible)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (ATAQUE),Movimiento con balon: Recortar hacia dentro (Verde) / Abrirse con el balon (Rojo)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (ATAQUE),Posesion: Aguantar el balon (Elegible)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (ATAQUE),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (ATAQUE),Centrar desde: Atras / la cal (Elegible)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (ATAQUE),Frecuencia centros: Centrar mas a menudo (Rojo) / Centrar menos a menudo (Verde)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (ATAQUE),Regate: Regatear mas (Verde) / Regatear menos (Rojo)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (ATAQUE),Disparos: Disparar mas a menudo (Rojo) / Disparar menos a menudo (Verde)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (ATAQUE),Riesgo en los pases: Tomar mas riesgos (Verde) / Tomar menos riesgos (Rojo)
+MEDIAPUNTA,ORGANIZADOR ADELANTADO (ATAQUE),Centrar hacia: 1er palo / Centro / 2º palo / Delantero objetivo (Elegir solo uno)
+MEDIAPUNTA,DELANTERO INTERIOR (APOYO),Mentalidad: Ofensiva
+MEDIAPUNTA,DELANTERO INTERIOR (APOYO),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegible)
+MEDIAPUNTA,DELANTERO INTERIOR (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+MEDIAPUNTA,DELANTERO INTERIOR (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+MEDIAPUNTA,DELANTERO INTERIOR (APOYO),Marcar jugador / posicion especifica: Elegible
+MEDIAPUNTA,DELANTERO INTERIOR (APOYO),Subir mas: Verde
+MEDIAPUNTA,DELANTERO INTERIOR (APOYO),Amplitud: Situarse mas cerrado (Elegible) / Abrirse a banda (Elegible)
+MEDIAPUNTA,DELANTERO INTERIOR (APOYO),Libertad de movimientos: Variar la posicion (Elegible) / Mantener posicion (Rojo)
+MEDIAPUNTA,DELANTERO INTERIOR (APOYO),Movimiento con balon: Recortar hacia dentro (Verde) / Abrirse con el balon (Rojo)
+MEDIAPUNTA,DELANTERO INTERIOR (APOYO),Posesion: Aguantar el balon (Elegible)
+MEDIAPUNTA,DELANTERO INTERIOR (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+MEDIAPUNTA,DELANTERO INTERIOR (APOYO),Centrar desde: Desde atras / desde la cal (Rojo)
+MEDIAPUNTA,DELANTERO INTERIOR (APOYO),Frecuencia de los centros: Centrar mas a menudo (Rojo) / menos (Verde)
+MEDIAPUNTA,DELANTERO INTERIOR (APOYO),Regate: Regatear mas (Verde) / Regatear menos (Rojo)
+MEDIAPUNTA,DELANTERO INTERIOR (APOYO),Disparos: Disparar mas o menos a menudo (Elegible)
+MEDIAPUNTA,DELANTERO INTERIOR (APOYO),Riesgo en los pases: Tomar mas riesgos (Verde) / menos riesgos (Rojo)
+MEDIAPUNTA,DELANTERO INTERIOR (APOYO),Centrar hacia: 1er palo / Centro / 2º palo / Delantero objetivo (Elegir solo uno)
+MEDIAPUNTA,DELANTERO INTERIOR (ATAQUE),Mentalidad: Ofensiva
+MEDIAPUNTA,DELANTERO INTERIOR (ATAQUE),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegible)
+MEDIAPUNTA,DELANTERO INTERIOR (ATAQUE),Marcajes: Marcajes mas ferreos (Elegible)
+MEDIAPUNTA,DELANTERO INTERIOR (ATAQUE),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+MEDIAPUNTA,DELANTERO INTERIOR (ATAQUE),Marcar jugador / posicion especifica: Elegible
+MEDIAPUNTA,DELANTERO INTERIOR (ATAQUE),Subir mas: Verde
+MEDIAPUNTA,DELANTERO INTERIOR (ATAQUE),Amplitud: Situarse mas cerrado (Elegible) / Abrirse a banda (Elegible)
+MEDIAPUNTA,DELANTERO INTERIOR (ATAQUE),Libertad de movimientos: Variar la posicion (Elegible) / Mantener posicion (Rojo)
+MEDIAPUNTA,DELANTERO INTERIOR (ATAQUE),Movimiento con balon: Recortar hacia dentro (Verde) / Abrirse con el balon (Rojo)
+MEDIAPUNTA,DELANTERO INTERIOR (ATAQUE),Posesion: Aguantar el balon (Elegible)
+MEDIAPUNTA,DELANTERO INTERIOR (ATAQUE),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+MEDIAPUNTA,DELANTERO INTERIOR (ATAQUE),Centrar desde: Desde atras / desde la cal (Rojo)
+MEDIAPUNTA,DELANTERO INTERIOR (ATAQUE),Frecuencia de los centros: Centrar mas a menudo (Rojo) / menos (Verde)
+MEDIAPUNTA,DELANTERO INTERIOR (ATAQUE),Regate: Regatear mas (Verde) / Regatear menos (Rojo)
+MEDIAPUNTA,DELANTERO INTERIOR (ATAQUE),Disparos: Disparar mas o menos a menudo (Elegible)
+MEDIAPUNTA,DELANTERO INTERIOR (ATAQUE),Riesgo en los pases: Tomar mas riesgos (Verde) / menos riesgos (Rojo)
+MEDIAPUNTA,DELANTERO INTERIOR (ATAQUE),Centrar hacia: 1er palo / Centro / 2º palo / Delantero objetivo (Elegir solo uno)
+MEDIAPUNTA,TREQUARTISTA (ATAQUE),Mentalidad: Ofensiva
+MEDIAPUNTA,TREQUARTISTA (ATAQUE),Activar presion: Equilibrado
+MEDIAPUNTA,TREQUARTISTA (ATAQUE),Marcajes: Elegible
+MEDIAPUNTA,TREQUARTISTA (ATAQUE),Entradas: Mas duro (Rojo) / Suave (Verde)
+MEDIAPUNTA,TREQUARTISTA (ATAQUE),Marcar jugador / posicion especifica: Ninguno
+MEDIAPUNTA,TREQUARTISTA (ATAQUE),Subir mas: Rojo
+MEDIAPUNTA,TREQUARTISTA (ATAQUE),Amplitud: Situarse mas cerrado (Elegible) / Abrirse a banda (Elegible)
+MEDIAPUNTA,TREQUARTISTA (ATAQUE),Libertad de movimientos: Variar la posicion (Verde) / Mantener posicion (Rojo)
+MEDIAPUNTA,TREQUARTISTA (ATAQUE),Movimiento con balon: Recortar hacia dentro (Elegible) / Abrirse con el balon (Elegible)
+MEDIAPUNTA,TREQUARTISTA (ATAQUE),Aguantar el balon (Elegible)
+MEDIAPUNTA,TREQUARTISTA (ATAQUE),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+MEDIAPUNTA,TREQUARTISTA (ATAQUE),Centrar desde: Desde atras / desde la cal (Elegible)
+MEDIAPUNTA,TREQUARTISTA (ATAQUE),Frecuencia de los centros: Centrar mas / menos a menudo (Elegible)
+MEDIAPUNTA,TREQUARTISTA (ATAQUE),Regate: Regatear mas (Verde) / Regatear menos (Rojo)
+MEDIAPUNTA,TREQUARTISTA (ATAQUE),Disparos: Disparar mas / menos a menudo (Elegible)
+MEDIAPUNTA,TREQUARTISTA (ATAQUE),Riesgo en los pases: Tomar mas riesgos (Verde) / Menos (Rojo)
+MEDIAPUNTA,TREQUARTISTA (ATAQUE),Centrar hacia: 1er palo / Centro / 2º palo / Delantero objetivo (Elegir solo uno)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (APOYO),Mentalidad: Ofensiva
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (APOYO),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegible)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (APOYO),Marcar jugador / posicion especifica: Elegible
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (APOYO),Subir mas: Elegible
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (APOYO),Amplitud: Situarse mas cerrado (Elegible) / Abrirse a banda (Elegible)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (APOYO),Moverse entre lineas: Elegible
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (APOYO),Libertad de movimientos: Mantener posicion (Verde) / Variar la posicion (Rojo)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (APOYO),Posesion: Aguantar el balon (Verde)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (APOYO),Movimiento con balon: Abrirse con el balon (Elegible) / Recortar hacia dentro (Elegible)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (APOYO),Centrar desde: Desde atras / desde la cal (Elegible)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (APOYO),Frecuencia de los centros: Centrar mas / menos a menudo (Elegible)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (APOYO),Regate: Regatear mas (Rojo) / Regatear menos (Verde)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (APOYO),Disparos: Disparar mas o menos a menudo (Elegible)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (APOYO),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (APOYO),Centrar hacia: 1er palo / Centro / 2º palo / Delantero objetivo (Elegir solo uno)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (ATAQUE),Mentalidad: Ofensiva
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (ATAQUE),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegible)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (ATAQUE),Marcajes: Marcajes mas ferreos (Elegible)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (ATAQUE),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (ATAQUE),Marcar jugador / posicion especifica: Elegible
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (ATAQUE),Subir mas: Verde
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (ATAQUE),Amplitud: Situarse mas cerrado (Elegible) / Abrirse a banda (Elegible)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (ATAQUE),Moverse entre lineas: Elegible
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (ATAQUE),Libertad de movimientos: Mantener y variar posicion se autoexcluyen (Elegibles)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (ATAQUE),Posesion: Aguantar el balon (Verde)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (ATAQUE),Movimiento con balon: Abrirse con el balon (Elegible) / Recortar hacia dentro (Elegible)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (ATAQUE),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (ATAQUE),Centrar desde: Desde atras / desde la cal (Elegible)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (ATAQUE),Frecuencia de los centros: Centrar mas / menos a menudo (Elegible)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (ATAQUE),Regate: Regatear mas (Rojo) / Regatear menos (Verde)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (ATAQUE),Disparos: Disparar mas o menos a menudo (Elegible)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (ATAQUE),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+MEDIAPUNTA,DELANTERO OBJETIVO ESCORADO (ATAQUE),Centrar hacia: 1er palo / Centro / 2º palo / Delantero objetivo (Elegir solo uno)
+MEDIAPUNTA,BUSCADOR DE ESPACIOS (ATAQUE),Mentalidad: Ofensiva
+MEDIAPUNTA,BUSCADOR DE ESPACIOS (ATAQUE),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegible)
+MEDIAPUNTA,BUSCADOR DE ESPACIOS (ATAQUE),Marcajes mas ferreos: Elegible
+MEDIAPUNTA,BUSCADOR DE ESPACIOS (ATAQUE),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+MEDIAPUNTA,BUSCADOR DE ESPACIOS (ATAQUE),Marcar jugador / posicion especifica: Ninguno
+MEDIAPUNTA,BUSCADOR DE ESPACIOS (ATAQUE),Subir mas: Verde
+MEDIAPUNTA,BUSCADOR DE ESPACIOS (ATAQUE),Situarse mas cerrado: Verde
+MEDIAPUNTA,BUSCADOR DE ESPACIOS (ATAQUE),Abrirse a banda: Rojo
+MEDIAPUNTA,BUSCADOR DE ESPACIOS (ATAQUE),Moverse entre lineas: Verde
+MEDIAPUNTA,BUSCADOR DE ESPACIOS (ATAQUE),Variar la posicion: Verde
+MEDIAPUNTA,BUSCADOR DE ESPACIOS (ATAQUE),Mantener posicion: Rojo
+MEDIAPUNTA,BUSCADOR DE ESPACIOS (ATAQUE),Movimiento con balon: Recortar hacia dentro (Rojo)
+MEDIAPUNTA,BUSCADOR DE ESPACIOS (ATAQUE),Movimiento con balon: Abrirse con el balon (Rojo)
+MEDIAPUNTA,BUSCADOR DE ESPACIOS (ATAQUE),Aguantar el balon: Elegible (Si se elige bloquea Regatear mas)
+MEDIAPUNTA,BUSCADOR DE ESPACIOS (ATAQUE),Pases directos: Mas cortos (Fijo)
+MEDIAPUNTA,BUSCADOR DE ESPACIOS (ATAQUE),Centrar desde: Desde atras / desde la cal (Rojo)
+MEDIAPUNTA,BUSCADOR DE ESPACIOS (ATAQUE),Frecuencia de los centros: Centrar mas (Rojo) / menos a menudo (Verde)
+MEDIAPUNTA,BUSCADOR DE ESPACIOS (ATAQUE),Regate: Regatear mas / menos (Elegible)
+MEDIAPUNTA,BUSCADOR DE ESPACIOS (ATAQUE),Disparos: Disparar mas a menudo (Elegible)
+MEDIAPUNTA,BUSCADOR DE ESPACIOS (ATAQUE),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+MEDIAPUNTA,EXTREMO INVERSO (APOYO),Mentalidad: Ofensiva
+MEDIAPUNTA,EXTREMO INVERSO (APOYO),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegible)
+MEDIAPUNTA,EXTREMO INVERSO (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+MEDIAPUNTA,EXTREMO INVERSO (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+MEDIAPUNTA,EXTREMO INVERSO (APOYO),Marcar jugador / posicion especifica: Ninguno
+MEDIAPUNTA,EXTREMO INVERSO (APOYO),Subir mas: Elegible
+MEDIAPUNTA,EXTREMO INVERSO (APOYO),Amplitud: Abrirse a banda (Elegible) / Situarse mas cerrado (Elegible)
+MEDIAPUNTA,EXTREMO INVERSO (APOYO),Libertad de movimientos: Mantener posicion (Elegible) / Variar la posicion (Elegible)
+MEDIAPUNTA,EXTREMO INVERSO (APOYO),Movimiento con balon: Recortar hacia dentro (Verde) / Abrirse con el balon (Rojo)
+MEDIAPUNTA,EXTREMO INVERSO (APOYO),Aguantar el balon (Elegible)
+MEDIAPUNTA,EXTREMO INVERSO (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+MEDIAPUNTA,EXTREMO INVERSO (APOYO),Centrar desde: Desde atras (Elegible) / Desde la cal (Rojo)
+MEDIAPUNTA,EXTREMO INVERSO (APOYO),Frecuencia de los centros: Centrar mas / menos a menudo (Elegible)
+MEDIAPUNTA,EXTREMO INVERSO (APOYO),Regate: Regatear mas (Verde) / Regatear menos (Rojo)
+MEDIAPUNTA,EXTREMO INVERSO (APOYO),Disparos: Disparar mas o menos a menudo (Elegible)
+MEDIAPUNTA,EXTREMO INVERSO (APOYO),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+MEDIAPUNTA,EXTREMO INVERSO (APOYO),Centrar hacia: 1er palo / Centro / 2º palo / Delantero objetivo (Elegir solo uno)
+MEDIAPUNTA,EXTREMO INVERSO (ATAQUE),Mentalidad: Ofensiva
+MEDIAPUNTA,EXTREMO INVERSO (ATAQUE),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegible)
+MEDIAPUNTA,EXTREMO INVERSO (ATAQUE),Marcajes: Marcajes mas ferreos (Elegible)
+MEDIAPUNTA,EXTREMO INVERSO (ATAQUE),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+MEDIAPUNTA,EXTREMO INVERSO (ATAQUE),Marcar jugador / posicion especifica: Ninguno
+MEDIAPUNTA,EXTREMO INVERSO (ATAQUE),Subir mas: Verde
+MEDIAPUNTA,EXTREMO INVERSO (ATAQUE),Amplitud: Abrirse a banda (Elegible) / Situarse mas cerrado (Elegible)
+MEDIAPUNTA,EXTREMO INVERSO (ATAQUE),Libertad de movimientos: Mantener posicion (Rojo) / Variar la posicion (Elegible)
+MEDIAPUNTA,EXTREMO INVERSO (ATAQUE),Movimiento con balon: Recortar hacia dentro (Verde) / Abrirse con el balon (Rojo)
+MEDIAPUNTA,EXTREMO INVERSO (ATAQUE),Aguantar el balon (Elegible)
+MEDIAPUNTA,EXTREMO INVERSO (ATAQUE),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+MEDIAPUNTA,EXTREMO INVERSO (ATAQUE),Centrar desde: Desde atras (Elegible) / Desde la cal (Rojo)
+MEDIAPUNTA,EXTREMO INVERSO (ATAQUE),Frecuencia de los centros: Centrar mas / menos a menudo (Elegible)
+MEDIAPUNTA,EXTREMO INVERSO (ATAQUE),Regate: Regatear mas (Verde) / Regatear menos (Rojo)
+MEDIAPUNTA,EXTREMO INVERSO (ATAQUE),Disparos: Disparar mas o menos a menudo (Elegible)
+MEDIAPUNTA,EXTREMO INVERSO (ATAQUE),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+MEDIAPUNTA,EXTREMO INVERSO (ATAQUE),Centrar hacia: 1er palo / Centro / 2º palo / Delantero objetivo (Elegir solo uno)
+DELANTERO,SEGUNDO DELANTERO (APOYO),Mentalidad: Ofensiva
+DELANTERO,SEGUNDO DELANTERO (APOYO),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegible)
+DELANTERO,SEGUNDO DELANTERO (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+DELANTERO,SEGUNDO DELANTERO (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+DELANTERO,SEGUNDO DELANTERO (APOYO),Marcar jugador / posicion especifica: Ninguno
+DELANTERO,SEGUNDO DELANTERO (APOYO),Moverse entre lineas: Verde
+DELANTERO,SEGUNDO DELANTERO (APOYO),Libertad de movimientos: Mantener posicion (Elegible) / Variar la posicion (Elegible)
+DELANTERO,SEGUNDO DELANTERO (APOYO),Posesion: Aguantar el balon (Verde)
+DELANTERO,SEGUNDO DELANTERO (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+DELANTERO,SEGUNDO DELANTERO (APOYO),Regate: Regatear mas / menos (Elegible)
+DELANTERO,SEGUNDO DELANTERO (APOYO),Disparos: Disparar mas o menos a menudo (Elegible)
+DELANTERO,SEGUNDO DELANTERO (APOYO),Riesgo en los pases: Tomar mas (Verde) o menos riesgos (Rojo)
+DELANTERO,SEGUNDO DELANTERO (ATAQUE),Mentalidad: Ofensiva
+DELANTERO,SEGUNDO DELANTERO (ATAQUE),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegible)
+DELANTERO,SEGUNDO DELANTERO (ATAQUE),Marcajes: Marcajes mas ferreos (Elegible)
+DELANTERO,SEGUNDO DELANTERO (ATAQUE),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+DELANTERO,SEGUNDO DELANTERO (ATAQUE),Marcar jugador / posicion especifica: Ninguno
+DELANTERO,SEGUNDO DELANTERO (ATAQUE),Moverse entre lineas: Verde
+DELANTERO,SEGUNDO DELANTERO (ATAQUE),Libertad de movimientos: Mantener posicion (Rojo) / Variar la posicion (Elegible)
+DELANTERO,SEGUNDO DELANTERO (ATAQUE),Posesion: Aguantar el balon (Verde)
+DELANTERO,SEGUNDO DELANTERO (ATAQUE),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+DELANTERO,SEGUNDO DELANTERO (ATAQUE),Regate: Regatear mas / menos (Elegible)
+DELANTERO,SEGUNDO DELANTERO (ATAQUE),Disparos: Disparar mas o menos a menudo (Elegible)
+DELANTERO,SEGUNDO DELANTERO (ATAQUE),Riesgo en los pases: Tomar mas (Verde) o menos riesgos (Rojo)
+DELANTERO,DELANTERO AVANZADO (ATAQUE),Mentalidad: Ofensiva
+DELANTERO,DELANTERO AVANZADO (ATAQUE),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegible)
+DELANTERO,DELANTERO AVANZADO (ATAQUE),Marcajes: Marcajes mas ferreos (Elegible)
+DELANTERO,DELANTERO AVANZADO (ATAQUE),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+DELANTERO,DELANTERO AVANZADO (ATAQUE),Marcar jugador / posicion especifica: Ninguno
+DELANTERO,DELANTERO AVANZADO (ATAQUE),Moverse entre lineas: Verde
+DELANTERO,DELANTERO AVANZADO (ATAQUE),Libertad de movimientos: Mantener posicion (Rojo) / Variar la posicion (Elegible)
+DELANTERO,DELANTERO AVANZADO (ATAQUE),Posesion: Aguantar el balon (Rojo)
+DELANTERO,DELANTERO AVANZADO (ATAQUE),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+DELANTERO,DELANTERO AVANZADO (ATAQUE),Regate: Regatear mas o menos (Elegible)
+DELANTERO,DELANTERO AVANZADO (ATAQUE),Disparos: Disparar mas o menos a menudo (Elegible)
+DELANTERO,DELANTERO AVANZADO (ATAQUE),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+DELANTERO,DELANTERO OBJETIVO (APOYO),Mentalidad: Ofensiva
+DELANTERO,DELANTERO OBJETIVO (APOYO),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegible)
+DELANTERO,DELANTERO OBJETIVO (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+DELANTERO,DELANTERO OBJETIVO (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+DELANTERO,DELANTERO OBJETIVO (APOYO),Marcar jugador / posicion especifica: Ninguno
+DELANTERO,DELANTERO OBJETIVO (APOYO),Moverse entre lineas (Elegible)
+DELANTERO,DELANTERO OBJETIVO (APOYO),Libertad de movimientos: Mantener posicion (Rojo) / Variar la posicion (Elegible)
+DELANTERO,DELANTERO OBJETIVO (APOYO),Posesion: Aguantar el balon (Verde)
+DELANTERO,DELANTERO OBJETIVO (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+DELANTERO,DELANTERO OBJETIVO (APOYO),Regate: Regatear menos (Verde) / Regatear mas (Rojo)
+DELANTERO,DELANTERO OBJETIVO (APOYO),Disparos: Disparar mas o menos a menudo (Elegible)
+DELANTERO,DELANTERO OBJETIVO (APOYO),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+DELANTERO,DELANTERO OBJETIVO (ATAQUE),Mentalidad: Ofensiva
+DELANTERO,DELANTERO OBJETIVO (ATAQUE),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegible)
+DELANTERO,DELANTERO OBJETIVO (ATAQUE),Marcajes: Marcajes mas ferreos (Elegible)
+DELANTERO,DELANTERO OBJETIVO (ATAQUE),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+DELANTERO,DELANTERO OBJETIVO (ATAQUE),Marcar jugador / posicion especifica: Ninguno
+DELANTERO,DELANTERO OBJETIVO (ATAQUE),Moverse entre lineas (Elegible)
+DELANTERO,DELANTERO OBJETIVO (ATAQUE),Libertad de movimientos: Mantener posicion (Rojo) / Variar la posicion (Elegible)
+DELANTERO,DELANTERO OBJETIVO (ATAQUE),Posesion: Aguantar el balon (Verde)
+DELANTERO,DELANTERO OBJETIVO (ATAQUE),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+DELANTERO,DELANTERO OBJETIVO (ATAQUE),Regate: Regatear menos (Verde) / Regatear mas (Rojo)
+DELANTERO,DELANTERO OBJETIVO (ATAQUE),Disparos: Disparar mas o menos a menudo (Elegible)
+DELANTERO,DELANTERO OBJETIVO (ATAQUE),Riesgo en los pases: Tomar mas o menos riesgos (Elegible)
+DELANTERO,ARIETE (ATAQUE),Mentalidad: Ofensiva
+DELANTERO,ARIETE (ATAQUE),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegible)
+DELANTERO,ARIETE (ATAQUE),Marcajes: Marcajes mas ferreos (Elegible)
+DELANTERO,ARIETE (ATAQUE),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+DELANTERO,ARIETE (ATAQUE),Marcar jugador / posicion especifica: Ninguno
+DELANTERO,ARIETE (ATAQUE),Moverse entre lineas (Elegible)
+DELANTERO,ARIETE (ATAQUE),Libertad de movimientos: Mantener posicion (Rojo) / Variar la posicion (Elegible)
+DELANTERO,ARIETE (ATAQUE),Posesion: Aguantar el balon (Rojo)
+DELANTERO,ARIETE (ATAQUE),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+DELANTERO,ARIETE (ATAQUE),Regate: Regatear mas (Rojo) / Regatear menos (Verde)
+DELANTERO,ARIETE (ATAQUE),Disparos: Disparar mas (Elegible) o menos a menudo (Rojo)
+DELANTERO,ARIETE (ATAQUE),Riesgo en los pases: Tomar mas riesgos (Rojo) / Tomar menos (Verde)
+DELANTERO,DELANTERO COMPLETO (APOYO),Mentalidad: Ofensiva
+DELANTERO,DELANTERO COMPLETO (APOYO),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegible)
+DELANTERO,DELANTERO COMPLETO (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+DELANTERO,DELANTERO COMPLETO (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+DELANTERO,DELANTERO COMPLETO (APOYO),Marcar jugador / posicion especifica: Ninguno
+DELANTERO,DELANTERO COMPLETO (APOYO),Moverse entre lineas: Verde
+DELANTERO,DELANTERO COMPLETO (APOYO),Libertad de movimientos: Mantener posicion (Rojo) / Variar la posicion (Verde)
+DELANTERO,DELANTERO COMPLETO (APOYO),Posesion: Aguantar el balon (Verde)
+DELANTERO,DELANTERO COMPLETO (APOYO),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+DELANTERO,DELANTERO COMPLETO (APOYO),Regate: Regatear mas (Verde) / Regatear menos (Rojo)
+DELANTERO,DELANTERO COMPLETO (APOYO),Disparos: Disparar mas o menos a menudo (Elegible)
+DELANTERO,DELANTERO COMPLETO (APOYO),Riesgo en los pases: Tomar mas riesgos (Verde) / Tomar menos (Rojo)
+DELANTERO,DELANTERO COMPLETO (ATAQUE),Mentalidad: Ofensiva
+DELANTERO,DELANTERO COMPLETO (ATAQUE),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegible)
+DELANTERO,DELANTERO COMPLETO (ATAQUE),Marcajes: Marcajes mas ferreos (Elegible)
+DELANTERO,DELANTERO COMPLETO (ATAQUE),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+DELANTERO,DELANTERO COMPLETO (ATAQUE),Marcar jugador / posicion especifica: Ninguno
+DELANTERO,DELANTERO COMPLETO (ATAQUE),Moverse entre lineas: Verde
+DELANTERO,DELANTERO COMPLETO (ATAQUE),Libertad de movimientos: Mantener posicion (Rojo) / Variar la posicion (Verde)
+DELANTERO,DELANTERO COMPLETO (ATAQUE),Posesion: Aguantar el balon (Verde)
+DELANTERO,DELANTERO COMPLETO (ATAQUE),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+DELANTERO,DELANTERO COMPLETO (ATAQUE),Regate: Regatear mas (Verde) / Regatear menos (Rojo)
+DELANTERO,DELANTERO COMPLETO (ATAQUE),Disparos: Disparar mas o menos a menudo (Elegible)
+DELANTERO,DELANTERO COMPLETO (ATAQUE),Riesgo en los pases: Tomar mas riesgos (Verde) / Tomar menos (Rojo)
+DELANTERO,DELANTERO PRESIONANTE (DEFENSA),Mentalidad: Defensiva
+DELANTERO,DELANTERO PRESIONANTE (DEFENSA),Activar presion: Mas insistente (Verde)
+DELANTERO,DELANTERO PRESIONANTE (DEFENSA),Marcajes: Marcajes mas ferreos (Rojo)
+DELANTERO,DELANTERO PRESIONANTE (DEFENSA),Entradas: Entrar mas duro (Verde) / Suavizar entradas (Rojo)
+DELANTERO,DELANTERO PRESIONANTE (DEFENSA),Marcar jugador / posicion especifica: Ninguno
+DELANTERO,DELANTERO PRESIONANTE (DEFENSA),Moverse entre lineas: Rojo
+DELANTERO,DELANTERO PRESIONANTE (DEFENSA),Libertad de movimientos: Mantener posicion (Verde) / Variar la posicion (Rojo)
+DELANTERO,DELANTERO PRESIONANTE (DEFENSA),Posesion: Aguantar el balon (Verde)
+DELANTERO,DELANTERO PRESIONANTE (DEFENSA),Pases directos: Mas cortos / Estandar / Mas directos (Elegir una)
+DELANTERO,DELANTERO PRESIONANTE (DEFENSA),Regate: Regatear mas (Rojo) / Regatear menos (Elegible)
+DELANTERO,DELANTERO PRESIONANTE (DEFENSA),Disparos: Disparar mas (Rojo) / Menos a menudo (Verde)
+DELANTERO,DELANTERO PRESIONANTE (DEFENSA),Riesgo en los pases: Tomar mas riesgos (Rojo) / Tomar menos riesgos (Verde)
+DELANTERO,DELANTERO PRESIONANTE (APOYO),Mentalidad: Ofensiva
+DELANTERO,DELANTERO PRESIONANTE (APOYO),Activar presion: Mas insistente (Verde)
+DELANTERO,DELANTERO PRESIONANTE (APOYO),Marcajes: Marcajes mas ferreos (Rojo)
+DELANTERO,DELANTERO PRESIONANTE (APOYO),Entradas: Entrar mas duro (Verde) / Suavizar entradas (Rojo)
+DELANTERO,DELANTERO PRESIONANTE (APOYO),Marcar jugador / posicion especifica: Ninguno
+DELANTERO,DELANTERO PRESIONANTE (APOYO),Moverse entre lineas: Elegible
+DELANTERO,DELANTERO PRESIONANTE (APOYO),Libertad de movimientos: Mantener / Variar la posicion (Elegible)
+DELANTERO,DELANTERO PRESIONANTE (APOYO),Posesion: Aguantar el balon (Verde)
+DELANTERO,DELANTERO PRESIONANTE (APOYO),Pases directos: Mas cortos / Estandar / Mas directos (Elegir una)
+DELANTERO,DELANTERO PRESIONANTE (APOYO),Regate: Regatear mas (Rojo) / Regatear menos (Elegible)
+DELANTERO,DELANTERO PRESIONANTE (APOYO),Disparos: Disparar mas / menos a menudo (Elegible)
+DELANTERO,DELANTERO PRESIONANTE (APOYO),Riesgo en los pases: Tomar mas riesgos (Rojo) / Menos (Elegible)
+DELANTERO,DELANTERO PRESIONANTE (ATAQUE),Mentalidad: Ofensiva
+DELANTERO,DELANTERO PRESIONANTE (ATAQUE),Activar presion: Mas insistente (Verde)
+DELANTERO,DELANTERO PRESIONANTE (ATAQUE),Marcajes: Marcajes mas ferreos (Rojo)
+DELANTERO,DELANTERO PRESIONANTE (ATAQUE),Entradas: Entrar mas duro (Verde) / Suavizar entradas (Rojo)
+DELANTERO,DELANTERO PRESIONANTE (ATAQUE),Marcar jugador / posicion especifica: Ninguno
+DELANTERO,DELANTERO PRESIONANTE (ATAQUE),Moverse entre lineas: Elegible
+DELANTERO,DELANTERO PRESIONANTE (ATAQUE),Libertad de movimientos: Mantener / Variar la posicion (Elegible)
+DELANTERO,DELANTERO PRESIONANTE (ATAQUE),Posesion: Aguantar el balon (Verde)
+DELANTERO,DELANTERO PRESIONANTE (ATAQUE),Pases directos: Mas cortos / Estandar / Mas directos (Elegir una)
+DELANTERO,DELANTERO PRESIONANTE (ATAQUE),Regate: Regatear mas (Rojo) / Regatear menos (Elegible)
+DELANTERO,DELANTERO PRESIONANTE (ATAQUE),Disparos: Disparar mas / menos a menudo (Elegible)
+DELANTERO,DELANTERO PRESIONANTE (ATAQUE),Riesgo en los pases: Tomar mas riesgos (Rojo) / Menos (Elegible)
+DELANTERO,TREQUARTISTA (ATAQUE),Mentalidad: Ofensiva
+DELANTERO,TREQUARTISTA (ATAQUE),Activar presion: Equilibrado
+DELANTERO,TREQUARTISTA (ATAQUE),Marcajes mas ferreos: Elegible
+DELANTERO,TREQUARTISTA (ATAQUE),Entradas: Mas duro (Rojo) / Suaves (Verde)
+DELANTERO,TREQUARTISTA (ATAQUE),Marcar jugador / posicion especifica: Ninguno
+DELANTERO,TREQUARTISTA (ATAQUE),Subir mas: Rojo
+DELANTERO,TREQUARTISTA (ATAQUE),Moverse entre lineas: Verde
+DELANTERO,TREQUARTISTA (ATAQUE),Libertad de movimientos: Variar la posicion (Verde) / Mantener posicion (Rojo)
+DELANTERO,TREQUARTISTA (ATAQUE),Posesion: Aguantar el balon (Elegible)
+DELANTERO,TREQUARTISTA (ATAQUE),Pases directos: Elegir uno (Mas cortos / Estandar / Mas directos)
+DELANTERO,TREQUARTISTA (ATAQUE),Regate: Regatear mas (Verde) / Regatear menos (Rojo)
+DELANTERO,TREQUARTISTA (ATAQUE),Disparos: Disparar mas o menos a menudo (Elegible)
+DELANTERO,TREQUARTISTA (ATAQUE),Riesgo en los pases: Tomar mas riesgos (Verde) / Tomar menos riesgos (Rojo)
+DELANTERO,FALSO NUEVE (APOYO),Mentalidad: Ofensiva
+DELANTERO,FALSO NUEVE (APOYO),Activar presion: Menos insistente / Equilibrado / Mas insistente (Elegible)
+DELANTERO,FALSO NUEVE (APOYO),Marcajes: Marcajes mas ferreos (Elegible)
+DELANTERO,FALSO NUEVE (APOYO),Entradas: Entrar mas duro / Suavizar entradas (Elegible)
+DELANTERO,FALSO NUEVE (APOYO),Marcar jugador / posicion especifica: Ninguno
+DELANTERO,FALSO NUEVE (APOYO),Moverse entre lineas: Elegible
+DELANTERO,FALSO NUEVE (APOYO),Libertad de movimientos: Variar la posicion (Elegible) / Mantener posicion (Rojo)
+DELANTERO,FALSO NUEVE (APOYO),Posesion: Aguantar el balon (Rojo)
+DELANTERO,FALSO NUEVE (APOYO),Pases directos: Elegir uno (Pases mas directos / Estandar / Mas cortos)
+DELANTERO,FALSO NUEVE (APOYO),Regate: Regatear mas (Verde) / Regatear menos (Rojo)
+DELANTERO,FALSO NUEVE (APOYO),Disparos: Disparar mas o menos a menudo (Elegible)
+DELANTERO,FALSO NUEVE (APOYO),Riesgo en los pases: Tomar mas riesgos (Verde) / Tomar menos (Rojo)

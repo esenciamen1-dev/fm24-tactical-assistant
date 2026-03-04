@@ -1,0 +1,307 @@
+SESIONES DE ENTRENAMIENTO - FM24:
+
+1. GENERAL:
+
+Pestana: Total - Todos los jugadores:
+
+Enfoque principal - Todos los jugadores: Una sesion completa en donde los jugadores trabajaran un poco en cada area de su juego. Se hara en equipo. PRIORIDAD: 100%, Familiaridad tactica: Mentalidad, Estilo de pase, Libertad creativa, Activar presion, Marcaje, Ritmo de juego, Amplitud, Posicion/rol/tarea, Atributos: Alcance aereo, Aceleracion, Agresividad, Agilidad, Anticipacion, Equilibrio, Mando en el area, Comunicacion, Serenidad, Concentracion, Centros, Decisiones, Regate, Remate, Control, Talento, Blocaje, Cabeceo, Alcance de salto, Saques de puerta, Tiros lejanos, Marcaje, Recuperacion fisica, Desmarques, Uno contra uno, Velocidad, Pases, Colocacion, Reflejos, Salidas (tendencia), Resistencia, Fuerza, Entradas, Juego en equipo, Tecnica, Saque con la mano, Vision, Sacrificio, Felicidad: Ligero aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Fatiga: Ligero aumento, Condicion: Reduccion.
+
+Pestana: Jugadores de campo:
+
+Enfoque principal - Jugadores de campo: Una sesion completa en donde los jugadores de campo trabajaran un poco en cada aspecto tecnico y mental de su juego. PRIORIDAD: 60%, Familiaridad tactica: Mentalidad, Estilo de pase, Libertad creativa, Activar presion, Marcaje, Ritmo de juego, Amplitud, Posicion/rol/tarea, Atributos: Agresividad, Anticipacion, Serenidad, Concentracion, Centros, Decisiones, Regate, Remate, Control, Talento, Cabeceo, Tiros lejanos, Marcaje, Desmarques, Pases, Colocacion, Entradas, Juego en equipo, Tecnica, Vision, Sacrificio, Felicidad: Ligero aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Portero: Los porteros trabajaran de forma separada en sus roles. PRIORIDAD: 40%, Familiaridad tactica: Mentalidad, Estilo de pase, Libertad creativa, Activar presion, Marcaje, Ritmo de juego, Amplitud, Posicion/rol/tarea, Atributos: Roles individuales, Cohesion del equipo: Ligero aumento.
+
+Pestana: Porteria:
+
+Enfoque principal - Portero: Una sesion completa en donde los porteros trabajaran un poco en cada aspecto del juego. Se hara en equipo. PRIORIDAD: 60%, Atributos: Alcance aereo, Agilidad, Anticipacion, Mando en el area, Comunicacion, Concentracion, Decisiones, Blocaje, Saques de puerta, Uno contra uno, Colocacion, Reflejos, Felicidad: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Ofensiva: Los jugadores de ataque trabajaran para apoyar a los porteros en esta sesion. PRIORIDAD: 20%, Atributos: Roles individuales.
+
+Enfoque terciario - Defensiva: Los jugadores defensivos trabajaran para apoyar a los porteros en esta sesion. PRIORIDAD: 20%, Atributos: Roles individuales.
+
+Pestana: Ofensiva:
+
+Enfoque principal - Jugadores de campo: Una sesion basada en los aspectos ofensivos del juego. Se hara en equipo. PRIORIDAD: 60%, Atributos: Centros, Regate, Remate, Control, Cabeceo, Tiros lejanos, Pases, Tecnica, Serenidad, Talento, Desmarques, Vision, Familiaridad tactica: Libertad creativa, Felicidad: Aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Influencia secundaria - PRIORIDAD: 20%, Atributos: Cabeceo, Marcaje, Entradas, Tecnica, Agresividad, Anticipacion, Concentracion, Decisiones, Colocacion, Juego en equipo, Sacrificio.
+
+Enfoque secundario - Portero: Los porteros trabajaran para evitar que les marquen goles durante esta sesion. PRIORIDAD: 20%, Atributos: Alcance aereo, Blocaje, Uno contra uno, Reflejos, Agilidad, Colocacion, Mando en el area, Comunicacion, Anticipacion, Concentracion, Decisiones, Familiaridad tactica: Libertad creativa, Felicidad: Ligero aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Pestana: Posesion:
+
+Enfoque principal - Jugadores de campo: Una sesion basada en la posesion de balon. Se hara en equipo. PRIORIDAD: 60%, Familiaridad tactica: Estilo de pase, Ritmo de juego, Atributos: Regate, Control, Pases, Tecnica, Anticipacion, Serenidad, Decisiones, Desmarques, Juego en equipo, Vision, Felicidad: Ligero aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Influencia secundaria - PRIORIDAD: 20%, Atributos: Marcaje, Entradas, Tecnica, Agresividad, Anticipacion, Concentracion, Decisiones, Colocacion, Juego en equipo, Sacrificio.
+
+Enfoque secundario - Portero: Los porteros trabajaran para evitar que les marquen goles durante esta sesion. PRIORIDAD: 20%, Familiaridad tactica: Estilo de pase, Ritmo de juego, Atributos: Pases, Serenidad, Concentracion, Decisiones, Vision, Control, Felicidad: Ligero aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Pestana: Defensiva:
+
+Enfoque principal - Jugadores de campo: Una sesion basada en los aspectos defensivos del juego. Se hara en equipo. PRIORIDAD: 60%, Familiaridad tactica: Activar presion, Marcaje, Atributos: Cabeceo, Marcaje, Entradas, Tecnica, Agresividad, Anticipacion, Concentracion, Decisiones, Colocacion, Juego en equipo, Sacrificio, Felicidad: Aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Influencia secundaria - PRIORIDAD: 20%, Atributos: Centros, Regate, Remate, Control, Cabeceo, Tiros lejanos, Pases, Tecnica, Serenidad, Talento, Desmarques, Vision.
+
+Enfoque secundario - Portero: Los porteros trabajaran para evitar que les marquen goles durante esta sesion. PRIORIDAD: 20%, Familiaridad tactica: Activar presion, Marcaje, Atributos: Alcance aereo, Blocaje, Uno contra uno, Reflejos, Agilidad, Colocacion, Mando en el area, Comunicacion, Anticipacion, Concentracion, Decisiones, Felicidad: Ligero aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Pestana: Tactica:
+
+Enfoque principal - Todos los jugadores: Una sesion basada en el aspecto tactico. Se hara en equipo. PRIORIDAD: 100%, Familiaridad tactica: Mentalidad, Amplitud, Posicion/rol/tarea, Atributos: Anticipacion, Serenidad, Concentracion, Decisiones, Desmarques, Colocacion, Juego en equipo, Vision, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Pestana: Fisico:
+
+Enfoque principal - Todos los jugadores: Una sesion centrada en el trabajo fisico. Se hara en equipo. PRIORIDAD: 100%, Atributos: Aceleracion, Agilidad, Equilibrio, Alcance de salto, Recuperacion fisica, Velocidad, Resistencia, Fuerza, Sacrificio, Alcance aereo, Riesgo de lesion: Aumento, Condicion: Reduccion, Fatiga: Aumento.
+
+2. PREPARACION DE PARTIDO:
+
+Pestana: Tacticas de partido:
+
+Enfoque principal - Todos los jugadores: Una sesion centrada por completo en preparar al equipo tacticamente para el proximo partido. PRIORIDAD: 100%, Familiaridad tactica: Mentalidad, Estilo de pase, Libertad creativa, Activar presion, Marcaje, Ritmo de juego, Amplitud, Posicion/rol/tarea, Atributos: Decisiones, Juego en equipo, Cohesion del equipo: Aumento, Condicion: Ligera reduccion.
+
+Pestana: Practica de partido:
+
+Enfoque principal - Todos los jugadores: Un partido completo de practica 11 contra 11 centrandonos en el proximo encuentro. PRIORIDAD: 100%, Familiaridad tactica: Mentalidad, Estilo de pase, Libertad creativa, Activar presion, Marcaje, Ritmo de juego, Amplitud, Posicion/rol/tarea, Atributos: Roles individuales, Felicidad: Enorme aumento, Cohesion del equipo: Enorme aumento, Ritmo: Aumento, Fatiga: Ligero aumento, Riesgo de lesion: Enorme aumento, Condicion: Enorme reduccion.
+
+3. OFENSIVA:
+
+Pestana: Atacar por las bandas:
+
+Enfoque principal - Ofensiva: Una sesion dedicada a jugar por banda de forma efectiva. Los jugadores se dividiran en unidades posicionales. PRIORIDAD: 60%, Atributos: Anticipacion, Centros, Regate, Remate, Cabeceo, Desmarques, Tecnica, Familiaridad tactica: Estilo de pase, Libertad creativa, Felicidad: Aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Defensiva: Defender ante la unidad de ataque. PRIORIDAD: 20%, Familiaridad tactica: Estilo de pase, Libertad creativa, Atributos: Cabeceo, Marcaje, Anticipacion, Decisiones, Colocacion, Felicidad: Ligero aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque terciario - Portero: Los porteros trabajaran para evitar que les marquen goles durante esta sesion. PRIORIDAD: 20%, Atributos: Mando en el area, Comunicacion, Blocaje, Reflejos, Anticipacion, Decisiones, Colocacion, Agilidad, Familiaridad tactica: Estilo de pase, Libertad creativa, Felicidad: Ligero aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion, Fatiga: Ligero aumento.
+
+Pestana: Ataque paciente:
+
+Enfoque principal - Ofensiva: Una sesion dedicada a un planteamiento paciente de ataque. Los jugadores se dividiran en unidades posicionales. PRIORIDAD: 60%, Atributos: Remate, Control, Pases, Tecnica, Serenidad, Decisiones, Talento, Desmarques, Vision, Juego en equipo, Familiaridad tactica: Estilo de pase, Libertad creativa, Felicidad: Ligero aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Defensiva: Defender ante la unidad de ataque. PRIORIDAD: 20%, Atributos: Marcaje, Entradas, Agresividad, Anticipacion, Decisiones, Colocacion, Familiaridad tactica: Estilo de pase, Libertad creativa, Felicidad: Ligero aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque terciario - Portero: Los porteros trabajaran para evitar que les marquen goles durante esta sesion. PRIORIDAD: 20%, Atributos: Comunicacion, Blocaje, Reflejos, Uno contra uno, Serenidad, Concentracion, Decisiones, Colocacion, Agilidad, Familiaridad tactica: Estilo de pase, Libertad creativa, Felicidad: Ligero aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Pestana: Ataque directo:
+
+Enfoque principal - Ofensiva: Una sesion dedicada a un planteamiento directo de ataque. Los jugadores se dividiran en unidades posicionales. PRIORIDAD: 60%, Atributos: Regate, Remate, Control, Tiros lejanos, Pases, Tecnica, Anticipacion, Desmarques, Vision, Familiaridad tactica: Estilo de pase, Libertad creativa, Felicidad: Aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Defensiva: Defender ante la unidad de ataque. PRIORIDAD: 20%, Atributos: Marcaje, Entradas, Anticipacion, Concentracion, Colocacion, Juego en equipo, Familiaridad tactica: Estilo de pase, Libertad creativa, Felicidad: Ligero aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque terciario - Portero: Los porteros trabajaran para evitar que les marquen goles durante esta sesion. PRIORIDAD: 20%, Atributos: Mando en el area, Comunicacion, Blocaje, Reflejos, Uno contra uno, Serenidad, Concentracion, Decisiones, Colocacion, Agilidad, Familiaridad tactica: Estilo de pase, Libertad creativa, Felicidad: Ligero aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Pestana: Atacar doblando:
+
+Enfoque principal - Defensiva: Una sesion centrada en atacar intentando doblar por la banda. PRIORIDAD: 60%, Atributos: Centros, Regate, Remate, Tiros lejanos, Anticipacion, Desmarques, Familiaridad tactica: Estilo de pase, Libertad creativa, Felicidad: Aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Ofensiva: Los jugadores de ataque trabajan en recuperarse y tratar de doblar por banda. PRIORIDAD: 20%, Familiaridad tactica: Estilo de pase, Libertad creativa, Atributos: Cabeceo, Marcaje, Entradas, Concentracion, Colocacion, Felicidad: Ligero aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque terciario - Portero: Los porteros trabajaran para evitar que les marquen goles durante esta sesion. PRIORIDAD: 20%, Familiaridad tactica: Estilo de pase, Libertad creativa, Atributos: Roles individuales, Cohesion del equipo: Ligero aumento.
+
+4. DEFENSIVA:
+
+Pestana: Defender cuando encaran:
+
+Enfoque principal - Defensiva: Una sesion dedicada a enfrentarse al rival cuando no se tiene la posesion. Los jugadores se dividiran en unidades posicionales. PRIORIDAD: 60%, Familiaridad tactica: Activar presion, Marcaje, Atributos: Marcaje, Entradas, Agresividad, Anticipacion, Decisiones, Colocacion, Felicidad: Ligero aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Ofensiva: Atacar a la unidad defensiva e intentar marcar goles. PRIORIDAD: 20%, Familiaridad tactica: Activar presion, Marcaje, Atributos: Remate, Control, Pases, Tecnica, Serenidad, Decisiones, Talento, Desmarques, Vision, Juego en equipo, Felicidad: Ligero aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque terciario - Portero: Los porteros trabajaran para evitar que les marquen goles durante esta sesion. PRIORIDAD: 20%, Familiaridad tactica: Activar presion, Marcaje, Atributos: Comunicacion, Blocaje, Reflejos, Uno contra uno, Serenidad, Concentracion, Decisiones, Colocacion, Agilidad, Felicidad: Ligero aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Pestana: Defender esperando:
+
+Enfoque principal - Defensiva: Una sesion dedicada a mantener el dibujo defensivo cuando no se tiene la posesion. Los jugadores se dividiran en unidades posicionales. PRIORIDAD: 60%, Familiaridad tactica: Activar presion, Marcaje, Atributos: Marcaje, Entradas, Anticipacion, Concentracion, Colocacion, Juego en equipo, Felicidad: Ligero aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Ofensiva: Atacar a la unidad defensiva e intentar marcar goles. PRIORIDAD: 20%, Familiaridad tactica: Activar presion, Marcaje, Atributos: Regate, Remate, Control, Tiros lejanos, Tecnica, Anticipacion, Desmarques, Vision, Felicidad: Aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque terciario - Portero: Los porteros trabajaran para evitar que les marquen goles durante esta sesion. PRIORIDAD: 20%, Familiaridad tactica: Activar presion, Marcaje, Atributos: Mando en el area, Comunicacion, Blocaje, Reflejos, Uno contra uno, Serenidad, Concentracion, Decisiones, Colocacion, Agilidad, Felicidad: Ligero aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Pestana: Defender bandas:
+
+Enfoque principal - Defensiva: Una sesion dedicada a defender en las bandas. Los jugadores se dividiran en unidades posicionales. PRIORIDAD: 60%, Familiaridad tactica: Activar presion, Marcaje, Atributos: Cabeceo, Marcaje, Anticipacion, Decisiones, Colocacion, Felicidad: Ligero aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Ofensiva: Atacar a la unidad defensiva e intentar marcar goles. PRIORIDAD: 20%, Familiaridad tactica: Activar presion, Marcaje, Atributos: Centros, Regate, Remate, Cabeceo, Tecnica, Anticipacion, Desmarques, Felicidad: Aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque terciario - Portero: Los porteros trabajaran para evitar que les marquen goles durante esta sesion. PRIORIDAD: 20%, Familiaridad tactica: Activar presion, Marcaje, Atributos: Mando en el area, Comunicacion, Blocaje, Reflejos, Uno contra uno, Serenidad, Concentracion, Decisiones, Colocacion, Agilidad, Felicidad: Ligero aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Pestana: Defender balones rasos:
+
+Enfoque principal - Defensiva: Trabajo especifico basado en defender balones rasos. Los jugadores se dividiran en unidades posicionales. PRIORIDAD: 60%, Atributos: Marcaje, Entradas, Tecnica, Concentracion, Colocacion, Felicidad: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Ofensiva: Atacar a la defensa. PRIORIDAD: 20%, Atributos: Roles individuales.
+
+Enfoque terciario - Portero: Los porteros trabajaran para evitar que les marquen goles durante esta sesion. PRIORIDAD: 20%, Atributos: Roles individuales.
+
+Pestana: Defender balones aereos:
+
+Enfoque principal - Defensiva: Trabajo especifico basado en defender balones aereos. Los jugadores se dividiran en unidades posicionales. PRIORIDAD: 60%, Atributos: Cabeceo, Marcaje, Tecnica, Concentracion, Colocacion, Felicidad: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Ofensiva: Atacar a la defensa. PRIORIDAD: 20%, Atributos: Roles individuales.
+
+Enfoque terciario - Portero: Los porteros trabajaran para evitar que les marquen goles durante esta sesion. PRIORIDAD: 20%, Atributos: Roles individuales.
+
+Pestana: Defender arriba:
+
+Enfoque principal - Ofensiva: Una sesion centrada en defender cuando no se tiene la posesion, centrandose especialmente en los contraataques. Los jugadores se dividiran en unidades posicionales. PRIORIDAD: 60%, Familiaridad tactica: Activar presion, Marcaje, Atributos: Cabeceo, Marcaje, Entradas, Concentracion, Colocacion, Felicidad: Ligero aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Defensiva: Trabaja contra la unidad de ataque e intenta sacar el balon jugado ante su frente defensivo. PRIORIDAD: 20%, Familiaridad tactica: Activar presion, Marcaje, Atributos: Centros, Regate, Remate, Tiros lejanos, Anticipacion, Desmarques, Felicidad: Aumento, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque terciario - Portero: Los porteros trabajaran para evitar que les marquen goles durante esta sesion. PRIORIDAD: 20%, Familiaridad tactica: Activar presion, Marcaje, Atributos: Roles individuales, Cohesion del equipo: Ligero aumento.
+
+5. TECNICA:
+
+Pestana: Convertir oportunidades:
+
+Enfoque principal - Ofensiva: Trabajo especifico basado en convertir oportunidades en goles. Los jugadores se dividiran en unidades posicionales. PRIORIDAD: 60%, Atributos: Remate, Cabeceo, Tiros lejanos, Tecnica, Anticipacion, Serenidad, Felicidad: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Defensiva: Defender ante la unidad de ataque. PRIORIDAD: 20%, Atributos: Roles individuales.
+
+Enfoque terciario - Portero: Los porteros trabajaran para evitar que les marquen goles durante esta sesion. PRIORIDAD: 20%, Atributos: Roles individuales.
+
+Pestana: Creacion de oportunidades:
+
+Enfoque principal - Ofensiva: Trabajo especifico basado en crear oportunidades de gol. Los jugadores se dividiran en unidades posicionales. PRIORIDAD: 60%, Atributos: Centros, Pases, Tecnica, Decisiones, Talento, Desmarques, Vision, Felicidad: Aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Defensiva: Defender ante la unidad de ataque. PRIORIDAD: 20%, Atributos: Roles individuales.
+
+Enfoque terciario - Portero: Los porteros trabajaran para evitar que les marquen goles durante esta sesion. PRIORIDAD: 20%, Atributos: Roles individuales.
+
+Pestana: Distribucion de balon:
+
+Enfoque principal - Ofensiva: Trabajo especifico basado en distribuir el balon de forma efectiva. Los jugadores se dividiran en unidades posicionales. PRIORIDAD: 60%, Atributos: Regate, Pases, Decisiones, Vision, Juego en equipo, Felicidad: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Defensiva: Defenderse ante la unidad de ataque e intentar recuperar la posesion. PRIORIDAD: 20%, Atributos: Marcaje, Entradas, Anticipacion, Decisiones, Concentracion, Colocacion, Juego en equipo, Felicidad: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque terciario - Portero: Los porteros se centraran especialmente en distribuir el balon desde su propia zona del campo. PRIORIDAD: 20%, Atributos: Control, Saques de puerta, Pases, Saque con la mano, Vision, Felicidad: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Pestana: Transicion - Presionar:
+
+Enfoque principal - Ofensiva: Trabajo especifico basado en las transiciones de defensa al ataque intentando presionar al rival. Los jugadores se dividiran en unidades posicionales. PRIORIDAD: 40%, Atributos: Control, Pases, Entradas, Anticipacion, Agresividad, Decisiones, Juego en equipo, Sacrificio, Felicidad: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Defensiva: Intenta evitar que la unidad de ataque pueda hacer transiciones comodamente. PRIORIDAD: 40%, Atributos: Control, Pases, Entradas, Anticipacion, Agresividad, Decisiones, Juego en equipo, Sacrificio, Felicidad: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque terciario - Portero: Los porteros trabajaran para evitar que les marquen goles durante esta sesion. PRIORIDAD: 20%, Atributos: Roles individuales.
+
+Pestana: Transicion - Restringir:
+
+Enfoque principal - Ofensiva: Trabajo especifico para la transicion a defensa despues de perder la posesion al restringir el espacio en que puede jugar el rival. Los jugadores se dividiran en unidades posicionales. PRIORIDAD: 40%, Atributos: Pases, Entradas, Anticipacion, Concentracion, Marcaje, Colocacion, Juego en equipo, Felicidad: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Defensiva: Intenta evitar que la unidad de ataque pueda hacer transiciones comodamente. PRIORIDAD: 40%, Atributos: Pases, Entradas, Anticipacion, Concentracion, Marcaje, Colocacion, Juego en equipo, Felicidad: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque terciario - Portero: Los porteros trabajaran para evitar que les marquen goles durante esta sesion. PRIORIDAD: 20%, Atributos: Roles individuales.
+
+Pestana: Retencion de balon:
+
+Enfoque principal - Ofensiva: Trabajo especifico basado en mantener el balon. Los jugadores se dividiran en unidades posicionales. PRIORIDAD: 60%, Atributos: Control, Anticipacion, Serenidad, Decisiones, Juego en equipo, Felicidad: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Defensiva: Defenderse ante la unidad de ataque e intentar recuperar la posesion. PRIORIDAD: 20%, Atributos: Marcaje, Entradas, Anticipacion, Decisiones, Concentracion, Colocacion, Juego en equipo, Felicidad: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque terciario - Portero: Los porteros trabajaran para evitar que les marquen goles durante esta sesion. PRIORIDAD: 20%, Atributos: Roles individuales.
+
+Pestana: Jugar desde atras:
+
+Enfoque principal - Defensiva: Una sesion centrada en desarrollar el juego tecnico desde zonas defensivas. PRIORIDAD: 60%, Atributos: Regate, Control, Pases, Serenidad, Talento, Vision, Juego en equipo, Felicidad: Aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Ofensiva: Una sesion centrada en desarrollar el juego tecnico desde zonas defensivas. PRIORIDAD: 20%, Atributos: Regate, Control, Pases, Serenidad, Talento, Vision, Juego en equipo, Felicidad: Aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque terciario - Portero: Los porteros trabajaran para evitar que les marquen goles durante esta sesion. PRIORIDAD: 20%, Atributos: Control, Saques de puerta, Pases, Saque con la mano, Vision, Felicidad: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+6. TACTICA:
+
+Pestana: Atacar sin balon:
+
+Enfoque principal - Ofensiva: Trabajo especifico basado en el aspecto tactico y mental de la fase ofensiva. Los jugadores se dividiran en unidades posicionales. PRIORIDAD: 60%, Familiaridad tactica: Mentalidad, Amplitud, Posicion/rol/tarea, Atributos: Anticipacion, Serenidad, Decisiones, Desmarques, Juego en equipo, Cohesion del equipo: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Defensiva: Defender ante la unidad de ataque. PRIORIDAD: 20%, Familiaridad tactica: Mentalidad, Amplitud, Posicion/rol/tarea, Atributos: Anticipacion, Concentracion, Decisiones, Colocacion, Juego en equipo, Cohesion del equipo: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque terciario - Portero: Los porteros trabajaran para evitar que les marquen goles durante esta sesion. PRIORIDAD: 20%, Familiaridad tactica: Mentalidad, Amplitud, Posicion/rol/tarea, Atributos: Anticipacion, Decisiones, Colocacion, Juego en equipo, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Pestana: Defender sin balon:
+
+Enfoque principal - Defensiva: Trabajo especifico basado en el aspecto tactico y mental de la fase defensiva. Los jugadores se dividiran en unidades posicionales. PRIORIDAD: 60%, Familiaridad tactica: Mentalidad, Amplitud, Posicion/rol/tarea, Atributos: Anticipacion, Concentracion, Decisiones, Colocacion, Juego en equipo, Cohesion del equipo: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Ofensiva: Atacar a la unidad defensiva e intentar marcar goles. PRIORIDAD: 20%, Familiaridad tactica: Mentalidad, Amplitud, Posicion/rol/tarea, Atributos: Anticipacion, Serenidad, Decisiones, Desmarques, Juego en equipo, Cohesion del equipo: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque terciario - Portero: Los porteros trabajaran para evitar que les marquen goles durante esta sesion. PRIORIDAD: 20%, Familiaridad tactica: Mentalidad, Amplitud, Posicion/rol/tarea, Atributos: Anticipacion, Decisiones, Colocacion, Juego en equipo, Cohesion del equipo: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+7. PORTERIA:
+
+Pestana: Paradas:
+
+Enfoque principal - Portero: Una sesion especifica para los porteros basada en detener disparos. Los jugadores de campo trabajaran en sus roles asignados. PRIORIDAD: 60%, Atributos: Uno contra uno, Reflejos, Anticipacion, Colocacion, Agilidad, Felicidad: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion, Fatiga: Ligero aumento.
+
+Enfoque secundario - Ofensiva: Atacar a la defensa. PRIORIDAD: 20%, Atributos: Roles individuales.
+
+Enfoque terciario - Defensiva: Defender ante la unidad de ataque. PRIORIDAD: 20%, Atributos: Roles individuales.
+
+Pestana: Blocaje:
+
+Enfoque principal - Portero: Una sesion especifica para los porteros basada en el agarre de balon. Los jugadores de campo trabajaran en sus roles asignados. PRIORIDAD: 60%, Atributos: Blocaje, Alcance aereo, Concentracion, Equilibrio, Felicidad: Ligero aumento, Fatiga: Ligero aumento, Riesgo de lesion: Aumento, Condicion: Reduccion.
+
+Enfoque secundario - Ofensiva: Atacar a la defensa. PRIORIDAD: 20%, Atributos: Roles individuales.
+
+Enfoque terciario - Defensiva: Defender ante la unidad de ataque. PRIORIDAD: 20%, Atributos: Roles individuales.
+
+Pestana: Uno contra uno:
+
+Enfoque principal - Portero: Una sesion especifica para los porteros basada en situaciones de uno contra uno. Los jugadores de campo trabajaran en sus roles asignados. PRIORIDAD: 60%, Atributos: Uno contra uno, Salidas (tendencia), Anticipacion, Decisiones, Aceleracion, Felicidad: Ligero aumento, Riesgo de lesion: Ligero aumento, Fatiga: Ligero aumento, Condicion: Reduccion.
+
+Enfoque secundario - Ofensiva: Atacar a la defensa. PRIORIDAD: 20%, Atributos: Roles individuales.
+
+Enfoque terciario - Defensiva: Defender ante la unidad de ataque. PRIORIDAD: 20%, Atributos: Roles individuales.
+
+Pestana: Distribucion:
+
+Enfoque principal - Portero: Una sesion especifica para los porteros basada en la distribucion del balon. Los jugadores de campo trabajaran en sus roles asignados. PRIORIDAD: 60%, Atributos: Control, Saques de puerta, Pases, Saque con la mano, Serenidad, Vision, Felicidad: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Ofensiva: Atacar a la defensa. PRIORIDAD: 20%, Atributos: Roles individuales.
+
+Enfoque terciario - Defensiva: Defender ante la unidad de ataque. PRIORIDAD: 20%, Atributos: Roles individuales.
+
+8. BALON PARADO:
+
+Pestana: Penaltis:
+
+Enfoque principal - Lanzadores: Una sesion basada en los penaltis. PRIORIDAD: 60%, Atributos: Penaltis, Serenidad, Felicidad: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque secundario - Jugadores de campo: Los jugadores de campo aparte de los lanzadores tambien practicaran los lanzamientos de penalti. PRIORIDAD: 20%, Atributos: Penaltis, Serenidad, Felicidad: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque terciario - Portero: Los porteros intentaran parar penaltis. PRIORIDAD: 20%, Atributos: Reflejos, Anticipacion, Decisiones, Felicidad: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Pestana: Rutinas de jugadas a balon parado:
+
+Enfoque principal - Lanzadores: Una sesion centrada en el envio de jugadas a balon parado. PRIORIDAD: 60%, Atributos: Tiros libres, Saques de esquina, Saques largos, Tecnica, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion, Felicidad: Ligera reduccion.
+
+Enfoque secundario - Jugadores de campo: Todo el mundo aparte de los lanzadores se dedicara a atacar o defender estas jugadas segun su posicion. PRIORIDAD: 20%, Atributos: Cabeceo, Marcaje, Anticipacion, Concentracion, Desmarques, Colocacion, Felicidad: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+Enfoque terciario - Portero: Los porteros trabajaran para evitar que les marquen goles durante esta sesion. PRIORIDAD: 20%, Atributos: Mando en el area, Blocaje, Anticipacion, Concentracion, Decisiones, Colocacion, Felicidad: Ligero aumento, Riesgo de lesion: Ligero aumento, Condicion: Ligera reduccion.
+
+9. FISICO:
+
+Pestana: Aguante:
+
+Enfoque principal - Todos los jugadores: Una sesion especializada basada en el aguante y la forma fisica de los jugadores. Se hara en equipo. PRIORIDAD: 100%, Atributos: Resistencia, Recuperacion fisica, Sacrificio, Felicidad: Ligera reduccion, Riesgo de lesion: Aumento, Condicion: Reduccion, Fatiga: Enorme aumento.
+
+Pestana: Resistencia:
+
+Enfoque principal - Todos los jugadores: Una sesion especializada de gimnasio, centrada en la potencia y fuerza de los jugadores. Se hara en equipo. PRIORIDAD: 100%, Atributos: Equilibrio, Alcance de salto, Fuerza, Sacrificio, Alcance aereo, Riesgo de lesion: Aumento, Condicion: Reduccion, Fatiga: Aumento.
+
+Pestana: Rapidez:
+
+Enfoque principal - Todos los jugadores: Una sesion especial basada en la rapidez. Se hara en equipo. PRIORIDAD: 100%, Atributos: Aceleracion, Agilidad, Velocidad, Fatiga: Aumento, Riesgo de lesion: Enorme aumento, Condicion: Enorme reduccion.
+
+Pestana: Recuperacion:
+
+Enfoque principal - Todos los jugadores: Una sesion especial en donde la plantilla estara con el equipo medico, centrandose en la recuperacion y prevencion de lesiones. Se hara en equipo. PRIORIDAD: 100%, Riesgo de lesion: Enorme reduccion, Fatiga: Reduccion, Condicion: Ligero aumento, Felicidad: Ligero aumento, Ritmo: Ligera reduccion.
+
+Pestana: Dar descanso:
+
+Enfoque principal - Todos los jugadores: Los jugadores se toman un descanso de los entrenamientos. PRIORIDAD: 100%, Fatiga: Enorme reduccion, Condicion: Aumento, Felicidad: Ligero aumento, Cohesion del equipo: Reduccion, Ritmo: Enorme reduccion.
+
+10. EXTRA-CURRICULAR:
+
+Pestana: Compromiso con la comunidad:
+
+Enfoque principal - Todos los jugadores: Tiempo dedicado a interactuar con la comunidad local y hacer actividades beneficas. Se llevan a cabo como equipo. PRIORIDAD: 100%, Atributos: Juego en equipo, Cohesion del equipo: Ligero aumento, Condicion: Ligera reduccion.
+
+Pestana: Cohesion equipo:
+
+Enfoque principal - Todos los jugadores: Tiempo dedicado a actividades sociales en las que participa todo el equipo. PRIORIDAD: 100%, Felicidad: Enorme aumento, Cohesion del equipo: Aumento, Atributos: Juego en equipo, Fatiga: Ligera reduccion, Condicion: Ligera reduccion.

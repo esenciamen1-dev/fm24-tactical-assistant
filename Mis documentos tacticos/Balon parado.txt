@@ -1,0 +1,107 @@
+INFORMACION GENERAL: Se pueden configurar hasta 3 rutinas por cada tipo de jugada a balon parado en ataque. Al crear una nueva rutina se puede elegir entre las siguientes plantillas: Segundo palo (efecto hacia dentro), Primer palo (efecto hacia dentro), Central (efecto hacia dentro), Segundo palo (efecto hacia fuera), Primer palo (efecto hacia fuera), Al centro (efecto hacia fuera). Tambien existe la opcion de Duplicar rutina actual.
+
+FRECUENCIA DE JUGADAS A BALON PARADO: Cuando se configuran varias rutinas, se puede asignar una prioridad a cada una que determinara la frecuencia con la que se utilizara durante el partido. Las opciones de prioridad son: Mas insistente, Media, Menos insistente.
+
+SECCION 1: SAQUES DE ESQUINA:
+
+Escenario: Ataque - Rutina 1:
+
+Envios: Tipo: Colgar hacia fuera / Colgar hacia dentro, Lanzador de corner: [Jugador asignado], Dirigir hacia: Combinar, En corto, Primer palo, Segundo palo, Frontal del area, Centro.
+
+Instrucciones - En el area:
+
+Amenazas aereas: La amenaza mas peligrosa en el juego aereo va primero. A1: Atacar primer palo, A2: Atacar primer palo, A3: Moverse por el segundo palo, A4: Adelantarse. Opciones disponibles - A - Amenazas aereas: Adelantarse, Atacar primer palo, Atacar segundo palo, Atacar el balon desde la frontal, Moverse por el primer palo, Moverse por el segundo palo, Marcar al portero.
+
+Amenazas en el area: La amenaza mas peligrosa en el area va primero. Arrastrar instrucciones a esta categoria. Opciones disponibles - B - Amenazas en el area: Adelantarse, Atacar primer palo, Atacar segundo palo, Atacar el balon desde la frontal, Moverse por el primer palo, Moverse por el segundo palo, Marcar al portero.
+
+Instrucciones - Fuera del area:
+
+Creadores: El mejor creador de juego va primero. C1: Situarse fuera del area (parte cercana), C2: Situarse fuera del area (parte lejana). Opciones disponibles - C - Creadores: Situarse fuera del area (centro), Situarse fuera del area (parte cercana), Situarse fuera del area (parte lejana), Recibir en corto.
+
+Defensas de recuperacion: El defensa mas recuperador va primero. D1: Quedarse atras, D2: Quedarse atras si se requiere (Si no se necesita: Adelantarse), D3: Quedarse atras si se requiere (Si no se necesita: Adelantarse). Opciones disponibles - D - Defensas de recuperacion: Quedarse atras, Quedarse atras si se requiere, Situarse fuera del area (centro), Situarse fuera del area (parte cercana), Situarse fuera del area (parte lejana). Opciones disponibles - Si no se necesita: Adelantarse, Situarse fuera del area (centro), Situarse fuera del area (parte cercana), Situarse fuera del area (parte lejana).
+
+Posiciones en el campo - Rutina 1: A1, A2: Primer palo, A3: Segundo palo, A4: Centro del area pequena, C1: Fuera del area, parte cercana, C2: Fuera del area, parte lejana, D1: Zona del circulo central, lado izquierdo, D2, D3: Zona del circulo central, adelantados respecto a D1.
+
+SECCION 2: TIROS LIBRES:
+
+Escenario: Ataque - Distancia de tiro - Rutina 1:
+
+Envios: Lanzador de tiros libres: [Jugador asignado]
+
+Instrucciones - En el area:
+
+Amenazas aereas: La amenaza mas peligrosa en el juego aereo va primero. A1: Adelantarse, A2: Adelantarse, A3: Adelantarse, A4: Adelantarse. Opciones disponibles - A - Amenazas aereas: Atacar primer palo, Atacar segundo palo, Adelantarse.
+
+Amenazas en el area: La amenaza mas peligrosa en el area va primero. Arrastrar instrucciones a esta categoria. Opciones disponibles - B - Amenazas en el area: Atacar primer palo, Atacar segundo palo, Adelantarse.
+
+Instrucciones - Fuera del area:
+
+Creadores: El mejor creador de juego va primero. C1: Situarse fuera del area (parte cercana), C2: Situarse fuera del area (parte lejana). Opciones disponibles - C - Creadores: Situarse fuera del area (centro), Situarse fuera del area (parte cercana), Situarse fuera del area (parte lejana), Ponerse con el lanzador.
+
+Defensas de recuperacion: El defensa mas recuperador va primero. D1: Quedarse atras, D2: Quedarse atras si se requiere (Si no se necesita: Adelantarse), D3: Quedarse atras si se requiere (Si no se necesita: Adelantarse). Opciones disponibles - D - Defensas de recuperacion: Quedarse atras, Quedarse atras si se requiere, Situarse fuera del area (centro), Situarse fuera del area (parte cercana), Situarse fuera del area (parte lejana). Opciones disponibles - Si no se necesita: Adelantarse, Situarse fuera del area (centro), Situarse fuera del area (parte cercana), Situarse fuera del area (parte lejana).
+
+Posiciones en el campo - Rutina 1: A1, A2, A3: Zona del area pequena / segundo palo, A4: Centro del area, C1: Fuera del area, parte cercana, C2: Fuera del area, parte lejana, D1: Zona del circulo central, D2: Zona media del campo, D3: Fuera del area, lado derecho.
+
+Escenario: Ataque - Escoradas - Rutina 1:
+
+Envios: Tipo: Colgar hacia fuera / Colgar hacia dentro, Lanzador de tiros libres: [Jugador asignado], Dirigir hacia: Combinar, En corto, Primer palo, Segundo palo, Frontal del area, Centro.
+
+Instrucciones - En el area:
+
+Amenazas aereas: La amenaza mas peligrosa en el juego aereo va primero. A1: Atacar primer palo, A2: Atacar primer palo, A3: Adelantarse, A4: Atacar segundo palo. Opciones disponibles - A - Amenazas aereas: Atacar primer palo, Atacar segundo palo, Adelantarse.
+
+Amenazas en el area: La amenaza mas peligrosa en el area va primero. Arrastrar instrucciones a esta categoria. Opciones disponibles - B - Amenazas en el area: Atacar primer palo, Atacar segundo palo, Adelantarse.
+
+Instrucciones - Fuera del area:
+
+Creadores: El mejor creador de juego va primero. C1: Situarse fuera del area (parte cercana), C2: Situarse fuera del area (parte lejana). Opciones disponibles - C - Creadores: Situarse fuera del area (centro), Situarse fuera del area (parte cercana), Situarse fuera del area (parte lejana), Ponerse con el lanzador.
+
+Defensas de recuperacion: El defensa mas recuperador va primero. D1: Quedarse atras, D2: Quedarse atras si se requiere (Si no se necesita: Adelantarse), D3: Quedarse atras si se requiere (Si no se necesita: Adelantarse). Opciones disponibles - D - Defensas de recuperacion: Quedarse atras, Quedarse atras si se requiere, Situarse fuera del area (centro), Situarse fuera del area (parte cercana), Situarse fuera del area (parte lejana). Opciones disponibles - Si no se necesita: Adelantarse, Situarse fuera del area (centro), Situarse fuera del area (parte cercana), Situarse fuera del area (parte lejana).
+
+Posiciones en el campo - Rutina 1: A1, A2: Primer palo, A3, A4: Segundo palo, C1: Fuera del area, parte cercana, C2: Fuera del area, parte lejana, D1: Zona media del campo, D2: Zona del circulo central, D3: Fuera del area, lado derecho.
+
+Escenario: Ataque - Lejanas - Rutina 1:
+
+Envios: Lanzador de tiros libres: [Jugador asignado], Dirigir hacia: Primer palo.
+
+Instrucciones - En el area:
+
+Amenazas aereas: La amenaza mas peligrosa en el juego aereo va primero. A1: Atacar primer palo, A2: Atacar primer palo. Opciones disponibles - A - Amenazas aereas: Atacar primer palo, Atacar segundo palo, Adelantarse.
+
+Amenazas en el area: La amenaza mas peligrosa en el area va primero. B1: Adelantarse, B2: Adelantarse. Opciones disponibles - B - Amenazas en el area: Atacar primer palo, Atacar segundo palo, Adelantarse.
+
+Instrucciones - Fuera del area:
+
+Creadores: El mejor creador de juego va primero. C1: Situarse fuera del area (parte cercana), C2: Situarse fuera del area (parte lejana). Opciones disponibles - C - Creadores: Situarse fuera del area (centro), Situarse fuera del area (parte cercana), Situarse fuera del area (parte lejana), Ponerse con el lanzador.
+
+Defensas de recuperacion: El defensa mas recuperador va primero. D1: Quedarse atras, D2: Quedarse atras si se requiere (Si no se necesita: Adelantarse), D3: Quedarse atras si se requiere (Si no se necesita: Adelantarse). Opciones disponibles - D - Defensas de recuperacion: Quedarse atras, Quedarse atras si se requiere, Situarse fuera del area (centro), Situarse fuera del area (parte cercana), Situarse fuera del area (parte lejana). Opciones disponibles - Si no se necesita: Adelantarse, Situarse fuera del area (centro), Situarse fuera del area (parte cercana), Situarse fuera del area (parte lejana).
+
+Posiciones en el campo - Rutina 1: A1, A2: Primer palo, B1, B2: Zona del area pequena, lado derecho, C1: Fuera del area, parte cercana, C2: Fuera del area, parte lejana, D1: Zona del circulo central, D2, D3: Zona media del campo.
+
+SECCION 3: SAQUES DE BANDA:
+
+Escenario: Ataque:
+
+Encargado de sacar de banda: Los saques de banda se efectuaran por parte del jugador mas adecuado en el lado del campo en que se produzca. Solo hay una instruccion seleccionable por rutina. Pulsa la opcion para cambiar las preferencias de rutina.
+
+Zona defensiva - Rutina 1: Mantener la posesion: El lanzador enviara el balon a un companero cercano para intentar mantener la posesion. Ganar metros: El lanzador enviara el balon hacia adelante para intentar ganar metros.
+
+Zona central - Rutina 1: Mantener la posesion: El lanzador enviara el balon a un companero cercano para intentar mantener la posesion. Ganar metros: El lanzador enviara el balon hacia adelante para intentar ganar metros.
+
+Zona de ataque - Rutina 1: Trabajar dentro del area: El equipo intentara crear una oportunidad de gol desde fuera del area grande. Lanzamiento en largo: El lanzador enviara el balon en largo hacia el area para crear una oportunidad de gol.
+
+Escenario: Defensa:
+
+Zona defensiva - Rutina 1:
+
+Instrucciones - En el area:
+
+Defensas aereos: El que mejor defiende en el juego aereo va primero. A1: Marcar en zona en el area pequena (centro), A2: Marcar en zona en el area pequena (cerca del centro), A3: Marcar en zona en el area pequena (lejos en el centro), A4: Marcar en zona en el area pequena (segundo palo), A5: Marcar en zona en el area pequena (primer palo). Opciones disponibles - A - Defensas aereos: Marcar en zona en el area pequena (primer palo), Marcar en zona en el area pequena (segundo palo), Marcar en zona en el area pequena (cerca del centro), Marcar en zona en el area pequena (centro), Marcar en zona en el area pequena (lejos en el centro), Marcar primer palo, Marcar segundo palo, Marcaje a jugador, Ir atras.
+
+Rastreadores: El que mejor persigue va primero. B1: Ir atras, B2: Marcaje a jugador, B3: Marcaje a jugador. Opciones disponibles - B - Rastreadores: Frontal del area, Marcaje a jugador, Ir atras, Marcar primer palo, Marcar segundo palo.
+
+Instrucciones - Fuera del area:
+
+Contratacantes: El que mejor juega al contrataque va primero. C1: Quedarse arriba (centro), C2: Quedarse arriba (parte cercana). Opciones disponibles - C - Contratacantes: Frontal del area, Quedarse arriba (centro), Quedarse arriba (parte lejana), Quedarse arriba (parte cercana).
+
+Posiciones en el campo - Rutina 1: A1: Area pequena, zona central, A2: Area pequena, cerca del centro, A3: Area pequena, lejos en el centro, A4: Area pequena, segundo palo, A5: Area pequena, primer palo, B1: Interior del area grande, B2: Interior del area grande, B3: Frontal del area, C1: Zona media del campo, lado derecho, C2: Zona media del campo, lado izquierdo.

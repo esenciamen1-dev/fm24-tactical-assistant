@@ -1,0 +1,37 @@
+MANUAL TECNICO DE GESTION Y ATRIBUTOS (FM24):
+
+I. REGLAS GENERALES Y BAREMOS: Para cualquier empleado o jugador, los atributos marcados como Magicos [M] o Vitales [V] deben cumplir el baremo de tu division actual. Baremos de Exigencia: 1ª Division: 16 - 20 (Elite mundial), 2ª Division: 12 - 15 (Nivel profesional solido), 3ª Division / Regional: 08 - 11 (Futbol modesto competitivo). Regla de Oro: Especializacion sobre polivalencia. Es preferible un empleado sobresaliente en una sola area que uno mediocre en varias.
+
+II. ORGANIGRAMA DE EMPLEADOS (Orden de Importancia):
+
+1. EL NUCLEO (Prioridad Maxima):
+
+FICHA S1: SEGUNDO ENTRENADOR: Magicos: Determinacion, Disciplina y Motivar., Vitales: Conocimientos Tacticos, Gestion de Personal, Juzgar Habilidad y Potencial., Adicionales: Adaptabilidad y Estilo de juego alineado (4-3-3).
+
+FICHA S2: PREPARADORES ESPECIALISTAS (Importante: Fichar suficientes para que la carga de entrenamiento sea siempre "Ligera").: Ataque / Defensa / Posesion: [M] + Atributo del area (Ataque, etc.) + Tactico., Porteros: [M] + Paradas / Distribucion / Blocaje., Fisico: [M] + Forma Fisica., Balon Parado: [M] + Conocimiento Tactico + Balon Parado.
+
+2. EL FUTURO (Prioridad Alta):
+
+FICHA S3: JEFE DE DESARROLLO DE JUVENILES: Magicos: Determinacion, Disciplina y Motivar (Nivel Elite)., Vitales: Juzgar Potencial y Trabajo con Cantera., Adicionales: Personalidad (Profesional o Ciudadano Ejemplar) y formacion 4-3-3.
+
+FICHA S4: EQUIPO DE OJEO: Magicos: Determinacion., Vitales: Juzgar Habilidad Actual y Juzgar Potencial., Adicionales: Adaptabilidad y Conocimiento del pais.
+
+3. SOPORTE (Prioridad Media):
+
+FICHA S5: EQUIPO MEDICO: Fisioterapeutas: [V] Fisioterapia + [M] Determinacion., Cientificos Deportivos: [V] Ciencia Deportiva + [M] Determinacion.
+
+FICHA S6: DIRECTOR DEPORTIVO Y CANTERA: Magicos: Determinacion., Vitales: Negociacion, Juzgar Potencial y Trabajo con Cantera.
+
+III. FICHA MAESTRA DE JUGADORES (Atributos por Puesto): En todos los puestos, la Determinacion se considera un atributo [M] invisible adicional.
+
+1. PORTEROS: Magicos: Anticipacion, Concentracion, Serenidad, Decisiones., Vitales: Mando en el area, Reflejos, Salidas, Saques de puerta, Uno contra uno, Colocacion, Agilidad.
+
+2. DEFENSAS CENTRALES: Magicos: Anticipacion, Concentracion, Decisiones, Serenidad., Vitales: Cabeceo, Entradas, Marcaje, Colocacion, Alcance de salto, Fuerza.
+
+3. DEFENSAS LATERALES: Magicos: Anticipacion, Colocacion, Concentracion, Decisiones., Vitales: Centros, Entradas, Regate, Tecnica, Desmarques, Juego en equipo, Sacrificio, Aceleracion, Resistencia, Velocidad.
+
+4. MEDIOCENTROS Y MEDIOS: Magicos: Anticipacion, Decisiones, Serenidad, Vision., Vitales: Entradas, Pases, Desmarques, Juego en equipo, Sacrificio, Resistencia.
+
+5. EXTREMOS Y MEDIAPUNTAS: Magicos: Anticipacion, Decisiones, Talento, Vision., Vitales: Control, Centros, Pases, Regate, Tecnica, Tiros lejanos, Desmarques.
+
+6. DELANTEROS: Magicos: Anticipacion, Serenidad, Decisiones, Concentracion., Vitales: Cabeceo, Control, Regate, Remate, Tecnica, Desmarques, Aceleracion, Agilidad, Fuerza.

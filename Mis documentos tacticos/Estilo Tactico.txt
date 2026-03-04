@@ -1,0 +1,78 @@
+CONTROL DE LA POSESION: Enfoque: Paciente y centrado en el balon. Se busca dominar mediante pases cortos y ritmo bajo, esperando a que aparezcan huecos de forma natural., Mentalidad: Positiva., Atributos Clave: Pases, Tecnica, Decisiones, Vision de juego y Colocacion., Nota: Ideal si tienes un centro del campo superior tecnicamente al resto de la liga.
+
+CONTRAPRESION: Enfoque: El estilo mas popular. Se basa en una intensidad fisica extrema para recuperar el balon inmediatamente despues de perderlo, aprovechando el desorden rival., Mentalidad: Positiva o Ofensiva., Atributos Clave: Resistencia, Trabajo en equipo, Agresividad, Anticipacion y Aceleracion., Nota: Requiere una plantilla muy joven o con fisico de elite; de lo contrario, el equipo se fundira al minuto 60.
+
+TIQUITACA: Enfoque: Una version extrema del control de posesion. Pases muy cortos, ritmo muy bajo y una linea defensiva muy adelantada. El objetivo es mover al rival hasta que pierda el foco., Mentalidad: Positiva., Atributos Clave: Pases, Primer toque, Tecnica, Talento, Agilidad y Decisiones., Nota: Obligatorio tener jugadores que no se pongan nerviosos bajo presion (Serenidad).
+
+TIQUITACA VERTICAL: Enfoque: Similar al Tiquitaca pero con mas "colmillo". Los pases son cortos pero buscan progresar hacia adelante mas rapido. Se juega en un dibujo mas estrecho., Mentalidad: Positiva., Atributos Clave: Pases, Tecnica, Vision de juego, Aceleracion y Desmarques., Nota: Excelente para equipos con mediapuntas creativos y delanteros rapidos.
+
+JUEGO POR BANDA: Enfoque: Estilo clasico. El objetivo es llevar el balon a las bandas para que extremos y laterales pongan centros al area., Mentalidad: Positiva., Atributos Clave: Centros, Regate, Velocidad, Remate de cabeza y Salto inicial., Nota: Ideal para tu 4-3-3 si tienes un "Delantero Objetivo" o "Ariete" potente en el aire.
+
+VIA RAPIDA: Enfoque: El futbol de toda la vida. Balones largos desde la defensa directamente al delantero centro para ganar la segunda jugada o pillar a la defensa saliendo., Mentalidad: Cauta o Equilibrada., Atributos Clave: Fuerza, Salto inicial, Remate de cabeza, Valentia y Anticipacion., Nota: Muy efectivo en 3ª division con delanteros fuertes contra centrales lentos.
+
+CONTRATAQUE FLUIDO: Enfoque: El equipo defiende en un bloque medio/bajo compacto. Al recuperar, los jugadores tienen libertad creativa para salir rapido y con pases elaborados., Mentalidad: Cauta., Atributos Clave: Pases, Vision de juego, Desmarques, Serenidad y Tecnica., Nota: Requiere jugadores inteligentes que sepan cuando correr y cuando pasar.
+
+CONTRATAQUE DIRECTO: Enfoque: Mas agresivo que el fluido. En cuanto se recupera el balon, se busca el pase largo al espacio para los delanteros. No se pierde tiempo en transiciones cortas., Mentalidad: Cauta o Defensiva., Atributos Clave: Velocidad, Aceleracion, Pases largos, Anticipacion y Desmarques., Nota: Perfecto si eres el "equipo pequeño" de la categoria pero tienes balas arriba.
+
+CATENACCIO: Enfoque: Estilo italiano defensivo por excelencia. Defensa ferrea, marcajes individuales y un bloque muy bajo. El objetivo es no encajar y ganar 1-0., Mentalidad: Defensiva., Atributos Clave: Marcaje, Entradas, Colocacion, Concentracion, Fuerza y Valentia., Nota: Suele usarse con formaciones de 5 defensas o 3 centrales.
+
+SACAR EL AUTOBUS: Enfoque: Defensa total. Se renuncia por completo al ataque para mantener el resultado o evitar una goleada. Los 11 jugadores defienden en su area., Mentalidad: Muy Defensiva., Atributos Clave: Concentracion, Colocacion, Remate de cabeza y Fuerza., Nota: Solo para los ultimos 10 minutos de un partido que vas ganando por la minima.
+
+PIZARRA EN BLANCO: Enfoque: Sin instrucciones predeterminadas. Es el lienzo vacio para que tu configures cada instruccion desde cero., Nota: Solo recomendable si eres un experto tactico y quieres un estilo 100% personalizado.
+
+ESTILO TACTICO (MATRIZ GLOBAL):
+
+ESTILOS PREDETERMINADOS: Control de la presion, Contrapresion, Tiquitaca, Tiquitaca vertical, Juego por la banda, Via rapida, Contrataque fluido, Contrataque directo, Catenaccio, Sacar el autobus, Pizarra en blanco.
+
+MENTALIDAD: Muy defensiva, Defensiva, Cauta, Equilibrada, Positiva, Ofensiva, Muy ofensiva.
+
+CON POSESION:
+
+AMPLITUD DEL ATAQUE: Estrecho, Poco abierto, Algo abierto, Algo mas abierto, Mucho mas abierto.
+
+PLANTEAMIENTO DE JUEGO: Pasar al espacio: SI / NO. Doblajes/Enfoque: Doblar por la izquierda, Doblar por dentro a la izquierda, Doblar por la derecha, Doblar por dentro a la derecha, Enfocar el juego por la izquierda, Enfocar el juego por el centro, Enfocar el juego por la derecha, Salir jugando desde la defensa.
+
+PASES DIRECTOS: Mucho mas en corto, Mas en corto, Algo mas en corto, Algo mas directo, Mucho mas directo.
+
+RITMO DE JUEGO: Bajo, Algo mas bajo, Algo mas alto, Alto, Mas alto.
+
+PERDER EL TIEMPO: Nunca, A veces, Con frecuencia.
+
+ULTIMO TERCIO:
+Centros: Variados, Colgados, Tocados, Rasos.
+Finalizacion: Intentar llevar el balon hasta el area, Hacer centros rapidos por la izquierda, Disparar cuando se pueda, Hacer centros rapidos por la derecha.
+Balon Parado: Buscar balon parado (SI / NO).
+
+REGATE: Regatear menos, Encarar a la defensa.
+
+LIBERTAD CREATIVA: Ser mas expresivos, Ser mas disciplinados.
+
+EN TRANSICION:
+
+TRAS PERDER POSESION: Contrapresion, Reagruparse.
+
+TRAS RECUPERAR POSESION: A la contra, Mantener el dibujo.
+
+PORTERO CON POSESION: Distribuir con rapidez, Ralentizar el juego.
+
+DISTRIBUIR A UN AREA: Por encima de la defensa, A las bandas, Al delantero objetivo, Al organizador. A los laterales / Centrales (se pueden senalar ambos o uno solo).
+
+DISTRIBUIR A JUGADOR: Elegir al jugador (Solo uno).
+
+TIPO DE DISTRIBUCION: Pasar con la mano, Lanzar en largo, Jugar en corto, Chutar en largo.
+
+SIN POSESION:
+
+DIBUJO DEFENSIVO:
+Linea de Presion: Bloque bajo, Bloque medio, Presion adelantada.
+Linea Defensiva: Mucho mas baja, Mas baja, Estandar, Alta, Mucho mas alta.
+
+ACTIVAR PRESION: Mucho menos insistente, menos insistente, Estandar, Mas insistente, Mucho mas insistente.
+
+ENTRADAS: Mantenerse de pie, Ser agresivos.
+
+LINEA DEFENSIVA: Adelantarse mas, Retroceder mas.
+
+ESTILO DE PRESION: Presionar dentro, Presionar fuera.
+
+COMPROMISO DE CENTROS: Evitar centros, Permitir centros.

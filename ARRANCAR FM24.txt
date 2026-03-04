@@ -1,0 +1,47 @@
+====================================
+FM24 TACTICAL ASSISTANT - ARRANCAR
+====================================
+
+ANTES DE EMPEZAR:
+- Asegúrate de que el archivo E:\fm24-app\backend\.env
+  tiene tu API Key de Anthropic:
+  ANTHROPIC_API_KEY=sk-ant-TU_CLAVE_AQUI
+
+====================================
+TERMINAL 1 - BACKEND
+====================================
+1. Abre CMD
+2. Escribe:
+   cd E:\fm24-app\backend
+3. Escribe:
+   py -3.11 -m uvicorn server:app --reload
+4. Espera hasta ver:
+   "Application startup complete."
+5. NO cierres esta ventana
+
+====================================
+TERMINAL 2 - FRONTEND
+====================================
+1. Abre OTRA ventana de CMD
+2. Escribe:
+   cd E:\fm24-app\frontend
+3. Escribe:
+   npm start
+4. Se abrirá el navegador solo
+   en http://localhost:3000
+
+====================================
+PARA CERRAR LA APP
+====================================
+- En cada terminal pulsa Ctrl+C
+
+====================================
+SI HAY ERRORES
+====================================
+- Backend no arranca:
+  py -3.11 -m pip install -r requirements.txt
+
+- Frontend no arranca:
+  npm install
+
+====================================

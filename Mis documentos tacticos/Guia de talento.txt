@@ -1,0 +1,35 @@
+GUIA MAESTRA DE IDENTIFICACION DE TALENTO:
+
+BAREMOS DE EXIGENCIA (Regla de Oro): Ningun atributo marcado como [M] o [V] debe estar por debajo del rango de tu division. Primera Division: Nivel Elite entre 16 y 20., Segunda Division: Nivel Profesional entre 12 y 15., Tercera / Regional: Nivel Modesto entre 08 y 11.
+
+BLOQUE 0: DATOS DE IDENTIFICACION: Filtro Rapido: Nombre, Edad, Valor de Mercado, Sueldo Actual, Personalidad.
+
+1. PORTEROS (El Muro):
+MAGICOS: Anticipacion, Concentracion, Serenidad, Decisiones.
+VITALES: Mando en el area, Reflejos, Salidas (tendencia), Saques de puerta, Uno contra uno, Colocacion, Agilidad.
+ADICIONALES: Alcance aereo, Blocaje, Comunicacion, Control, Excentricidad, Pases, Saque con la mano, Vision, Aceleracion.
+
+2. DEFENSAS CENTRALES (La Torre):
+MAGICOS: Anticipacion, Concentracion, Decisiones, Serenidad.
+VITALES: Cabeceo, Entradas, Marcaje, Colocacion, Alcance de salto, Fuerza.
+ADICIONALES: Control, Pases, Regate, Tecnica, Agresividad, Sacrificio, Valentia, Agilidad, Velocidad.
+
+3. DEFENSAS LATERALES (El Pulmon):
+MAGICOS: Anticipacion, Colocacion, Concentracion, Decisiones.
+VITALES: Centros, Entradas, Regate, Tecnica, Desmarques, Juego en equipo, Sacrificio, Aceleracion, Resistencia, Velocidad.
+ADICIONALES: Control, Marcaje, Pases, Talento, Agilidad, Equilibrio, Serenidad.
+
+4. MEDIOCENTROS (El Motor):
+MAGICOS: Anticipacion, Decisiones, Serenidad, Vision.
+VITALES: Entradas, Pases, Desmarques, Juego en equipo, Sacrificio, Resistencia.
+ADICIONALES: Control, Regate, Remate, Tecnica, Tiros lejanos, Agresividad, Concentracion, Colocacion, Aceleracion, Equilibrio, Fuerza, Velocidad.
+
+5. EXTREMOS Y MEDIAPUNTAS (La Magia):
+MAGICOS: Anticipacion, Decisiones, Talento, Vision.
+VITALES: Control, Centros, Pases, Regate, Tecnica, Tiros lejanos, Desmarques.
+ADICIONALES: Concentracion, Serenidad, Remate, Agilidad, Aceleracion.
+
+6. DELANTEROS (El Gol):
+MAGICOS: Anticipacion, Serenidad, Decisiones, Concentracion.
+VITALES: Cabeceo, Control, Regate, Remate, Tecnica, Desmarques, Aceleracion, Agilidad, Fuerza.
+ADICIONALES: Tiros lejanos, Juego en equipo, Sacrificio, Vision, Alcance de salto, Equilibrio, Resistencia, Velocidad, Talento.
